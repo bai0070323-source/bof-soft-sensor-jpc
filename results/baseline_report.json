@@ -1,0 +1,2359 @@
+{
+  "core_refit": {
+    "max_abs": 0.0,
+    "differences": [
+      {
+        "species": "CO",
+        "heat": "h01",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h01",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h01",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h01",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h01",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h01",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h02",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h02",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h02",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h02",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h02",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h02",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h03",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h03",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h03",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h03",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h03",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h03",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h04",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h04",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h04",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h04",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h04",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h04",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h05",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h05",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h05",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h05",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h05",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h05",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h06",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h06",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h06",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h06",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h06",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h06",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h07",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h07",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h07",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h07",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h07",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h07",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h08",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h08",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h08",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h08",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h08",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h08",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h09",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h09",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h09",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h09",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h09",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h09",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h10",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h10",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h10",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h10",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h10",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO",
+        "heat": "h10",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h01",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h01",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h01",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h01",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h01",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h01",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h02",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h02",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h02",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h02",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h02",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h02",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h04",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h04",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h04",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h04",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h04",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h04",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h05",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h05",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h05",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h05",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h05",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h05",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h06",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h06",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h06",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h06",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h06",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h06",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h07",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h07",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h07",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h07",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h07",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h07",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h08",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h08",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h08",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h08",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h08",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h08",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h09",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h09",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h09",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h09",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h09",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h09",
+        "model": "elapsed",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h10",
+        "model": "moe",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h10",
+        "model": "phase",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h10",
+        "model": "fusion",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h10",
+        "model": "spectral16",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h10",
+        "model": "spectral32",
+        "max_abs": 0.0
+      },
+      {
+        "species": "CO2",
+        "heat": "h10",
+        "model": "elapsed",
+        "max_abs": 0.0
+      }
+    ],
+    "recalibrated_lead_differences": [
+      {
+        "species": "CO2",
+        "heat": "h03",
+        "archived_s": 30.0,
+        "recalibrated_s": 30.5,
+        "status": "ok"
+      }
+    ]
+  },
+  "software": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "numba": "0.68.1",
+    "python-calamine": "0.9.1",
+    "scikit-learn": "1.9.1"
+  },
+  "aggregates": {
+    "CO": {
+      "all": {
+        "elapsed": {
+          "matched_mae": 7.05114144097274,
+          "full_mae": 6.773244068298693
+        },
+        "phase": {
+          "matched_mae": 6.596205610453866,
+          "full_mae": 6.297571543040089
+        },
+        "moe": {
+          "matched_mae": 5.871239169567545,
+          "full_mae": 5.637056223070488
+        },
+        "short_window_process": {
+          "matched_mae": 5.310356836291218,
+          "full_mae": 5.084509034092404,
+          "moe_minus_process": 0.5608823332763279,
+          "moe_wins": 4,
+          "p_exploratory": 0.13671875
+        },
+        "dynamic_process": {
+          "matched_mae": 5.467814199472803,
+          "full_mae": 5.236798962009143,
+          "moe_minus_process": 0.40342497009474176,
+          "moe_wins": 3,
+          "p_exploratory": 0.205078125
+        }
+      },
+      "regular": {
+        "elapsed": {
+          "matched_mae": 5.9179442819843615,
+          "full_mae": 5.713141177946316
+        },
+        "phase": {
+          "matched_mae": 5.419463434895727,
+          "full_mae": 5.19118784801907
+        },
+        "moe": {
+          "matched_mae": 5.523846605910787,
+          "full_mae": 5.290927431174563
+        },
+        "short_window_process": {
+          "matched_mae": 5.0901751875659595,
+          "full_mae": 4.8875983646574985,
+          "moe_minus_process": 0.4336714183448271,
+          "moe_wins": 4,
+          "p_exploratory": 0.2578125
+        },
+        "dynamic_process": {
+          "matched_mae": 5.173427108205284,
+          "full_mae": 4.9733787260923545,
+          "moe_minus_process": 0.35041949770550385,
+          "moe_wins": 3,
+          "p_exploratory": 0.31640625
+        }
+      },
+      "h05": {
+        "elapsed": {
+          "matched_mae": 17.249915871868144,
+          "full_mae": 16.314170081470106
+        },
+        "phase": {
+          "matched_mae": 17.186885190477117,
+          "full_mae": 16.255024798229257
+        },
+        "moe": {
+          "matched_mae": 8.997772242478366,
+          "full_mae": 8.75221535013381
+        },
+        "short_window_process": {
+          "matched_mae": 7.291991674818532,
+          "full_mae": 6.856705059006549,
+          "moe_minus_process": 1.7057805676598337,
+          "moe_wins": 0,
+          "p_exploratory": null
+        },
+        "dynamic_process": {
+          "matched_mae": 8.117298020880483,
+          "full_mae": 7.607581085260235,
+          "moe_minus_process": 0.8804742215978827,
+          "moe_wins": 0,
+          "p_exploratory": null
+        }
+      }
+    },
+    "CO2": {
+      "all": {
+        "elapsed": {
+          "matched_mae": 2.7040325019693743,
+          "full_mae": 2.9142649915153633
+        },
+        "phase": {
+          "matched_mae": 2.6410827133480135,
+          "full_mae": 2.7623623383864335
+        },
+        "moe": {
+          "matched_mae": 2.124309483340334,
+          "full_mae": 2.222364928427628
+        },
+        "short_window_process": {
+          "matched_mae": 2.0791275371494753,
+          "full_mae": 2.013733863235603,
+          "moe_minus_process": 0.04518194619085965,
+          "moe_wins": 5,
+          "p_exploratory": 0.7578125
+        },
+        "dynamic_process": {
+          "matched_mae": 2.1126421060992753,
+          "full_mae": 2.0461168500762286,
+          "moe_minus_process": 0.01166737724105924,
+          "moe_wins": 5,
+          "p_exploratory": 0.943359375
+        }
+      },
+      "regular": {
+        "elapsed": {
+          "matched_mae": 2.2726782146571023,
+          "full_mae": 2.4917239261395263
+        },
+        "phase": {
+          "matched_mae": 2.1788394938834004,
+          "full_mae": 2.275561436367749
+        },
+        "moe": {
+          "matched_mae": 1.9657089347690058,
+          "full_mae": 2.0334798641607983
+        },
+        "short_window_process": {
+          "matched_mae": 1.9546132887784582,
+          "full_mae": 1.8949693199403228,
+          "moe_minus_process": 0.011095645990547675,
+          "moe_wins": 5,
+          "p_exploratory": 0.9609375
+        },
+        "dynamic_process": {
+          "matched_mae": 1.980060537687795,
+          "full_mae": 1.9201350679142257,
+          "moe_minus_process": -0.014351602918789168,
+          "moe_wins": 5,
+          "p_exploratory": 0.94921875
+        }
+      },
+      "h05": {
+        "elapsed": {
+          "matched_mae": 6.586221087779822,
+          "full_mae": 6.7171345798978965
+        },
+        "phase": {
+          "matched_mae": 6.801271688529535,
+          "full_mae": 7.1435704565545945
+        },
+        "moe": {
+          "matched_mae": 3.5517144204822944,
+          "full_mae": 3.922330506829092
+        },
+        "short_window_process": {
+          "matched_mae": 3.199755772488627,
+          "full_mae": 3.082614752893127,
+          "moe_minus_process": 0.3519586479936674,
+          "moe_wins": 0,
+          "p_exploratory": null
+        },
+        "dynamic_process": {
+          "matched_mae": 3.3058762218025994,
+          "full_mae": 3.1799528895342584,
+          "moe_minus_process": 0.24583819867969492,
+          "moe_wins": 0,
+          "p_exploratory": null
+        }
+      }
+    }
+  },
+  "selections": [
+    {
+      "species": "CO",
+      "heat": "h01",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          8.437714643801428
+        ],
+        [
+          "ridge",
+          0.01,
+          8.674109531962685
+        ],
+        [
+          "ridge",
+          0.1,
+          8.979085864440085
+        ],
+        [
+          "boost",
+          7,
+          4.848626693437874
+        ],
+        [
+          "boost",
+          15,
+          5.099669721734083
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h01",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          8.53814510510331
+        ],
+        [
+          "ridge",
+          0.01,
+          8.868021241589483
+        ],
+        [
+          "ridge",
+          0.1,
+          9.17855523375359
+        ],
+        [
+          "boost",
+          7,
+          4.939542773090198
+        ],
+        [
+          "boost",
+          15,
+          5.082060221106945
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h02",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.184306783423404
+        ],
+        [
+          "ridge",
+          0.01,
+          9.542835309297892
+        ],
+        [
+          "ridge",
+          0.1,
+          9.958879058777367
+        ],
+        [
+          "boost",
+          7,
+          5.59181447813575
+        ],
+        [
+          "boost",
+          15,
+          5.954151954853497
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h02",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.08729714930518
+        ],
+        [
+          "ridge",
+          0.01,
+          9.556052796114573
+        ],
+        [
+          "ridge",
+          0.1,
+          10.081210885074368
+        ],
+        [
+          "boost",
+          7,
+          5.605630088155521
+        ],
+        [
+          "boost",
+          15,
+          6.031554420163327
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h03",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.201468850373546
+        ],
+        [
+          "ridge",
+          0.01,
+          9.412986085336644
+        ],
+        [
+          "ridge",
+          0.1,
+          9.607180045543018
+        ],
+        [
+          "boost",
+          7,
+          5.209476387346448
+        ],
+        [
+          "boost",
+          15,
+          5.419868917358225
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h03",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.273642599704438
+        ],
+        [
+          "ridge",
+          0.01,
+          9.551020012617208
+        ],
+        [
+          "ridge",
+          0.1,
+          9.758110911621042
+        ],
+        [
+          "boost",
+          7,
+          5.258278766215692
+        ],
+        [
+          "boost",
+          15,
+          5.486886533298861
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h04",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.128328143482356
+        ],
+        [
+          "ridge",
+          0.01,
+          9.411880382854328
+        ],
+        [
+          "ridge",
+          0.1,
+          9.832663226855237
+        ],
+        [
+          "boost",
+          7,
+          5.686234899419291
+        ],
+        [
+          "boost",
+          15,
+          5.771400605197488
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h04",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.035054623480956
+        ],
+        [
+          "ridge",
+          0.01,
+          9.446438382568614
+        ],
+        [
+          "ridge",
+          0.1,
+          9.975913956795303
+        ],
+        [
+          "boost",
+          7,
+          5.820861712567556
+        ],
+        [
+          "boost",
+          15,
+          6.039076092637945
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h05",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          8.91988108926893
+        ],
+        [
+          "ridge",
+          0.01,
+          8.834399456662062
+        ],
+        [
+          "ridge",
+          0.1,
+          8.923833954936732
+        ],
+        [
+          "boost",
+          7,
+          5.286425486360328
+        ],
+        [
+          "boost",
+          15,
+          5.4438350595884275
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h05",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          8.66315230041107
+        ],
+        [
+          "ridge",
+          0.01,
+          8.620729595564741
+        ],
+        [
+          "ridge",
+          0.1,
+          8.747144258588747
+        ],
+        [
+          "boost",
+          7,
+          5.369636337549461
+        ],
+        [
+          "boost",
+          15,
+          5.438722586610066
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h06",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.798941687545696
+        ],
+        [
+          "ridge",
+          0.01,
+          9.422398706388769
+        ],
+        [
+          "ridge",
+          0.1,
+          9.932502808715267
+        ],
+        [
+          "boost",
+          7,
+          5.887541987797702
+        ],
+        [
+          "boost",
+          15,
+          5.933180045839054
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h06",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.4175473646586
+        ],
+        [
+          "ridge",
+          0.01,
+          9.463972461245788
+        ],
+        [
+          "ridge",
+          0.1,
+          10.044608964772404
+        ],
+        [
+          "boost",
+          7,
+          5.914874795921893
+        ],
+        [
+          "boost",
+          15,
+          5.902222073569515
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h07",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          8.864820171109114
+        ],
+        [
+          "ridge",
+          0.01,
+          8.68744870001505
+        ],
+        [
+          "ridge",
+          0.1,
+          9.03798511761374
+        ],
+        [
+          "boost",
+          7,
+          5.374330442354785
+        ],
+        [
+          "boost",
+          15,
+          5.652127185265487
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h07",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          8.654094036568516
+        ],
+        [
+          "ridge",
+          0.01,
+          8.804691266146177
+        ],
+        [
+          "ridge",
+          0.1,
+          9.254965843204085
+        ],
+        [
+          "boost",
+          7,
+          5.433222315610598
+        ],
+        [
+          "boost",
+          15,
+          5.61591235594231
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h08",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.502690470490101
+        ],
+        [
+          "ridge",
+          0.01,
+          9.33393713410545
+        ],
+        [
+          "ridge",
+          0.1,
+          9.793811555111889
+        ],
+        [
+          "boost",
+          7,
+          5.8045671054640415
+        ],
+        [
+          "boost",
+          15,
+          5.949050995305601
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h08",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.186086654676936
+        ],
+        [
+          "ridge",
+          0.01,
+          9.391408646622015
+        ],
+        [
+          "ridge",
+          0.1,
+          9.94799947789604
+        ],
+        [
+          "boost",
+          7,
+          5.886273598238748
+        ],
+        [
+          "boost",
+          15,
+          6.05828811338277
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h09",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.55569006733342
+        ],
+        [
+          "ridge",
+          0.01,
+          9.767328877481004
+        ],
+        [
+          "ridge",
+          0.1,
+          10.169818124330131
+        ],
+        [
+          "boost",
+          7,
+          5.593257393737222
+        ],
+        [
+          "boost",
+          15,
+          5.858183446147406
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h09",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.420494917703708
+        ],
+        [
+          "ridge",
+          0.01,
+          9.806826421536774
+        ],
+        [
+          "ridge",
+          0.1,
+          10.306011097251314
+        ],
+        [
+          "boost",
+          7,
+          5.751564117786554
+        ],
+        [
+          "boost",
+          15,
+          6.028066529604757
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h10",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.425541936306441
+        ],
+        [
+          "ridge",
+          0.01,
+          9.842215559142353
+        ],
+        [
+          "ridge",
+          0.1,
+          10.255345158148671
+        ],
+        [
+          "boost",
+          7,
+          5.174270236615118
+        ],
+        [
+          "boost",
+          15,
+          5.398907559754718
+        ]
+      ]
+    },
+    {
+      "species": "CO",
+      "heat": "h10",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          9.429985922775076
+        ],
+        [
+          "ridge",
+          0.01,
+          9.938284049646084
+        ],
+        [
+          "ridge",
+          0.1,
+          10.416369970627294
+        ],
+        [
+          "boost",
+          7,
+          5.25689418196583
+        ],
+        [
+          "boost",
+          15,
+          5.450980949008396
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h01",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.4572540562938756
+        ],
+        [
+          "ridge",
+          0.01,
+          3.9848828922705084
+        ],
+        [
+          "ridge",
+          0.1,
+          4.451180695312901
+        ],
+        [
+          "boost",
+          7,
+          1.8221012390447544
+        ],
+        [
+          "boost",
+          15,
+          1.8037602080342943
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h01",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.2598556284191367
+        ],
+        [
+          "ridge",
+          0.01,
+          3.931987545041485
+        ],
+        [
+          "ridge",
+          0.1,
+          4.535275578976115
+        ],
+        [
+          "boost",
+          7,
+          1.8515613979971013
+        ],
+        [
+          "boost",
+          15,
+          1.850699930027329
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h02",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.705583792584361
+        ],
+        [
+          "ridge",
+          0.01,
+          4.232936881628621
+        ],
+        [
+          "ridge",
+          0.1,
+          4.538270033285275
+        ],
+        [
+          "boost",
+          7,
+          1.9224636759678715
+        ],
+        [
+          "boost",
+          15,
+          1.9399145283659378
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h02",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.5695408173207195
+        ],
+        [
+          "ridge",
+          0.01,
+          4.1626882713377364
+        ],
+        [
+          "ridge",
+          0.1,
+          4.604501267802554
+        ],
+        [
+          "boost",
+          7,
+          1.884885149829227
+        ],
+        [
+          "boost",
+          15,
+          1.8688155411408718
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h03",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.616898792537329
+        ],
+        [
+          "ridge",
+          0.01,
+          4.113128816681566
+        ],
+        [
+          "ridge",
+          0.1,
+          4.465238270603627
+        ],
+        [
+          "boost",
+          7,
+          2.104160394407693
+        ],
+        [
+          "boost",
+          15,
+          2.141907458837018
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h03",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.444611065502869
+        ],
+        [
+          "ridge",
+          0.01,
+          4.065926603112497
+        ],
+        [
+          "ridge",
+          0.1,
+          4.537368557696127
+        ],
+        [
+          "boost",
+          7,
+          2.137047540516449
+        ],
+        [
+          "boost",
+          15,
+          2.1021864490391895
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h04",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.6691335978153186
+        ],
+        [
+          "ridge",
+          0.01,
+          4.145037878726014
+        ],
+        [
+          "ridge",
+          0.1,
+          4.5109612953854645
+        ],
+        [
+          "boost",
+          7,
+          2.220748154895795
+        ],
+        [
+          "boost",
+          15,
+          2.2395386077138344
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h04",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.5028359762024013
+        ],
+        [
+          "ridge",
+          0.01,
+          4.0893712526788235
+        ],
+        [
+          "ridge",
+          0.1,
+          4.577711152802369
+        ],
+        [
+          "boost",
+          7,
+          2.2797057949700372
+        ],
+        [
+          "boost",
+          15,
+          2.2348023416938725
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h05",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          2.694697697148399
+        ],
+        [
+          "ridge",
+          0.01,
+          2.7077019269166342
+        ],
+        [
+          "ridge",
+          0.1,
+          2.728040777630007
+        ],
+        [
+          "boost",
+          7,
+          1.9608184328035685
+        ],
+        [
+          "boost",
+          15,
+          2.017876201717329
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h05",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          2.510944646178348
+        ],
+        [
+          "ridge",
+          0.01,
+          2.570311503774982
+        ],
+        [
+          "ridge",
+          0.1,
+          2.620282434133281
+        ],
+        [
+          "boost",
+          7,
+          1.9686041799335372
+        ],
+        [
+          "boost",
+          15,
+          1.988084718695784
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h06",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.884418775688366
+        ],
+        [
+          "ridge",
+          0.01,
+          4.473982166511385
+        ],
+        [
+          "ridge",
+          0.1,
+          4.747554808255354
+        ],
+        [
+          "boost",
+          7,
+          2.1658240426564874
+        ],
+        [
+          "boost",
+          15,
+          2.248959605197794
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h06",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.7720543832305813
+        ],
+        [
+          "ridge",
+          0.01,
+          4.386642026495129
+        ],
+        [
+          "ridge",
+          0.1,
+          4.776200969164107
+        ],
+        [
+          "boost",
+          7,
+          2.1560730411198588
+        ],
+        [
+          "boost",
+          15,
+          2.201820252656373
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h07",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.6408076184819382
+        ],
+        [
+          "ridge",
+          0.01,
+          4.079082161651852
+        ],
+        [
+          "ridge",
+          0.1,
+          4.465883165444276
+        ],
+        [
+          "boost",
+          7,
+          2.0685540893101595
+        ],
+        [
+          "boost",
+          15,
+          2.1075125000492303
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h07",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.467741802447914
+        ],
+        [
+          "ridge",
+          0.01,
+          4.038428577194214
+        ],
+        [
+          "ridge",
+          0.1,
+          4.549350648207648
+        ],
+        [
+          "boost",
+          7,
+          2.1506897265865423
+        ],
+        [
+          "boost",
+          15,
+          2.1519221845376824
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h08",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.837028105309181
+        ],
+        [
+          "ridge",
+          0.01,
+          4.32751239895644
+        ],
+        [
+          "ridge",
+          0.1,
+          4.707700210048384
+        ],
+        [
+          "boost",
+          7,
+          2.2323959221676146
+        ],
+        [
+          "boost",
+          15,
+          2.240932887026469
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h08",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        15
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.6962490217253725
+        ],
+        [
+          "ridge",
+          0.01,
+          4.298992679298901
+        ],
+        [
+          "ridge",
+          0.1,
+          4.7922622807475665
+        ],
+        [
+          "boost",
+          7,
+          2.271716226293141
+        ],
+        [
+          "boost",
+          15,
+          2.2707264462237657
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h09",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.735879898682086
+        ],
+        [
+          "ridge",
+          0.01,
+          4.198093722326934
+        ],
+        [
+          "ridge",
+          0.1,
+          4.559468775972695
+        ],
+        [
+          "boost",
+          7,
+          2.150050398761129
+        ],
+        [
+          "boost",
+          15,
+          2.222549205617577
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h09",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.597123927208767
+        ],
+        [
+          "ridge",
+          0.01,
+          4.169265186305068
+        ],
+        [
+          "ridge",
+          0.1,
+          4.6458877880098965
+        ],
+        [
+          "boost",
+          7,
+          2.1992954540993868
+        ],
+        [
+          "boost",
+          15,
+          2.229725451768192
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h10",
+      "model": "short_window_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.684819977124763
+        ],
+        [
+          "ridge",
+          0.01,
+          4.194140476524976
+        ],
+        [
+          "ridge",
+          0.1,
+          4.63220327558258
+        ],
+        [
+          "boost",
+          7,
+          2.0995553330346133
+        ],
+        [
+          "boost",
+          15,
+          2.1046255435638392
+        ]
+      ]
+    },
+    {
+      "species": "CO2",
+      "heat": "h10",
+      "model": "dynamic_process",
+      "selected": [
+        "boost",
+        7
+      ],
+      "inner_mae": [
+        [
+          "ridge",
+          0.001,
+          3.523097344568296
+        ],
+        [
+          "ridge",
+          0.01,
+          4.157666364262325
+        ],
+        [
+          "ridge",
+          0.1,
+          4.729484347458252
+        ],
+        [
+          "boost",
+          7,
+          2.213187580317633
+        ],
+        [
+          "boost",
+          15,
+          2.2202776034648073
+        ]
+      ]
+    }
+  ]
+}

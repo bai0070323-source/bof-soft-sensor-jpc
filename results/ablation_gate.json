@@ -1,0 +1,3562 @@
+{
+  "design": "Frozen archived V3 experts and routing settings. Reliability-neutral routing sets both reliabilities to one. Static mixing uses available-expert renormalization and phase fallback; weights are equal or chosen by inner LOHO on a quarter-step simplex. Low reliability means either original V3 reliability is strictly below 0.8.",
+  "summary": [
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 5.637056223070488,
+      "reference_mae": 6.038307014168266,
+      "delta": -0.4012507910977788,
+      "wins": 2,
+      "losses": 0,
+      "n_heats": 10,
+      "n_rows": 12887,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 4.391164594080057,
+      "reference_mae": 5.001807214865198,
+      "delta": -0.6106426207851415,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 7,
+      "n_rows": 2880,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 5.871239169567545,
+      "reference_mae": 6.308708043347433,
+      "delta": -0.4374688737798881,
+      "wins": 2,
+      "losses": 0,
+      "n_heats": 10,
+      "n_rows": 12297,
+      "p_exploratory": 0.5
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 5.674526091065638,
+      "reference_mae": 5.68938975655509,
+      "delta": -0.014863665489451665,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 9,
+      "n_rows": 9417,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 5.637056223070488,
+      "reference_mae": 6.0965636113654496,
+      "delta": -0.4595073882949629,
+      "wins": 5,
+      "losses": 5,
+      "n_heats": 10,
+      "n_rows": 12887,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 4.391164594080057,
+      "reference_mae": 5.709249727262667,
+      "delta": -1.3180851331826102,
+      "wins": 5,
+      "losses": 2,
+      "n_heats": 7,
+      "n_rows": 2880,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 5.871239169567545,
+      "reference_mae": 6.376336545197961,
+      "delta": -0.5050973756304156,
+      "wins": 5,
+      "losses": 5,
+      "n_heats": 10,
+      "n_rows": 12297,
+      "p_exploratory": 0.759765625
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 5.674526091065638,
+      "reference_mae": 5.554437400381673,
+      "delta": 0.1200886906839655,
+      "wins": 5,
+      "losses": 4,
+      "n_heats": 9,
+      "n_rows": 9417,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 5.637056223070488,
+      "reference_mae": 6.513479084374022,
+      "delta": -0.8764228613035344,
+      "wins": 9,
+      "losses": 1,
+      "n_heats": 10,
+      "n_rows": 12887,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 4.391164594080057,
+      "reference_mae": 5.471561516822894,
+      "delta": -1.0803969227428376,
+      "wins": 5,
+      "losses": 2,
+      "n_heats": 7,
+      "n_rows": 2880,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 5.871239169567545,
+      "reference_mae": 6.7949789719023155,
+      "delta": -0.9237398023347687,
+      "wins": 9,
+      "losses": 1,
+      "n_heats": 10,
+      "n_rows": 12297,
+      "p_exploratory": 0.05078125
+    },
+    {
+      "species": "CO",
+      "cohort": "all",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 5.674526091065638,
+      "reference_mae": 6.47333053814571,
+      "delta": -0.7988044470800717,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 9417,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 5.290927431174563,
+      "reference_mae": 5.301620950190259,
+      "delta": -0.010693519015696139,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 9,
+      "n_rows": 12183,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 3.6233966526803383,
+      "reference_mae": 3.6233966526803383,
+      "delta": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "n_heats": 6,
+      "n_rows": 2235,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 5.523846605910787,
+      "reference_mae": 5.5349788717222195,
+      "delta": -0.011132265811432241,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 9,
+      "n_rows": 11652,
+      "p_exploratory": 1.0
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 5.674526091065638,
+      "reference_mae": 5.68938975655509,
+      "delta": -0.014863665489451665,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 9,
+      "n_rows": 9417,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 5.290927431174563,
+      "reference_mae": 5.207331746975636,
+      "delta": 0.08359568419892789,
+      "wins": 4,
+      "losses": 5,
+      "n_heats": 9,
+      "n_rows": 12183,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 3.6233966526803383,
+      "reference_mae": 4.188399264473243,
+      "delta": -0.565002611792904,
+      "wins": 4,
+      "losses": 2,
+      "n_heats": 6,
+      "n_rows": 2235,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 5.523846605910787,
+      "reference_mae": 5.4365569942200445,
+      "delta": 0.08728961169074351,
+      "wins": 4,
+      "losses": 5,
+      "n_heats": 9,
+      "n_rows": 11652,
+      "p_exploratory": 0.484375
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 5.674526091065638,
+      "reference_mae": 5.554437400381673,
+      "delta": 0.1200886906839655,
+      "wins": 5,
+      "losses": 4,
+      "n_heats": 9,
+      "n_rows": 9417,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 5.290927431174563,
+      "reference_mae": 6.11315471787214,
+      "delta": -0.8222272866975777,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 12183,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 3.6233966526803383,
+      "reference_mae": 4.635698267957568,
+      "delta": -1.0123016152772302,
+      "wins": 4,
+      "losses": 2,
+      "n_heats": 6,
+      "n_rows": 2235,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 5.523846605910787,
+      "reference_mae": 6.384783189889811,
+      "delta": -0.8609365839790228,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 11652,
+      "p_exploratory": 0.08984375
+    },
+    {
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 5.674526091065638,
+      "reference_mae": 6.47333053814571,
+      "delta": -0.7988044470800717,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 9417,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 8.75221535013381,
+      "reference_mae": 12.668481589970332,
+      "delta": -3.9162662398365224,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 704,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 8.997772242478366,
+      "reference_mae": 13.272270587974356,
+      "delta": -4.27449834549599,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 645,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 8.997772242478366,
+      "reference_mae": 13.272270587974356,
+      "delta": -4.27449834549599,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 645,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 8.75221535013381,
+      "reference_mae": 14.09965039087379,
+      "delta": -5.347435040739981,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 704,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 8.997772242478366,
+      "reference_mae": 14.834352503999213,
+      "delta": -5.836580261520847,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 645,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 8.997772242478366,
+      "reference_mae": 14.834352503999213,
+      "delta": -5.836580261520847,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 645,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 8.75221535013381,
+      "reference_mae": 10.116398382890955,
+      "delta": -1.3641830327571451,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 704,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 8.997772242478366,
+      "reference_mae": 10.486741010014848,
+      "delta": -1.4889687675364822,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 645,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 8.997772242478366,
+      "reference_mae": 10.486741010014848,
+      "delta": -1.4889687675364822,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 645,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 2.222364928427628,
+      "reference_mae": 2.501803184137171,
+      "delta": -0.2794382557095427,
+      "wins": 7,
+      "losses": 0,
+      "n_heats": 10,
+      "n_rows": 12967,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 1.6353156908508673,
+      "reference_mae": 2.183367525057224,
+      "delta": -0.5480518342063566,
+      "wins": 7,
+      "losses": 0,
+      "n_heats": 7,
+      "n_rows": 2906,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 2.124309483340334,
+      "reference_mae": 2.4275026680715457,
+      "delta": -0.3031931847312109,
+      "wins": 7,
+      "losses": 0,
+      "n_heats": 10,
+      "n_rows": 12377,
+      "p_exploratory": 0.015625
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 2.1468588468451917,
+      "reference_mae": 2.1462759587992988,
+      "delta": 0.0005828880458930522,
+      "wins": 0,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 9471,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 2.222364928427628,
+      "reference_mae": 2.6824222581707535,
+      "delta": -0.4600573297431252,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 10,
+      "n_rows": 12967,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 1.6353156908508673,
+      "reference_mae": 2.3529175606019215,
+      "delta": -0.7176018697510551,
+      "wins": 7,
+      "losses": 0,
+      "n_heats": 7,
+      "n_rows": 2906,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 2.124309483340334,
+      "reference_mae": 2.6093929519710684,
+      "delta": -0.4850834686307336,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 10,
+      "n_rows": 12377,
+      "p_exploratory": 0.03515625
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 2.1468588468451917,
+      "reference_mae": 2.369331834806183,
+      "delta": -0.22247298796099146,
+      "wins": 5,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 9471,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 2.222364928427628,
+      "reference_mae": 2.6991372362780357,
+      "delta": -0.4767723078504078,
+      "wins": 9,
+      "losses": 1,
+      "n_heats": 10,
+      "n_rows": 12967,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 1.6353156908508673,
+      "reference_mae": 1.8773216562419413,
+      "delta": -0.24200596539107416,
+      "wins": 2,
+      "losses": 5,
+      "n_heats": 7,
+      "n_rows": 2906,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 2.124309483340334,
+      "reference_mae": 2.5590292884125563,
+      "delta": -0.43471980507222197,
+      "wins": 8,
+      "losses": 2,
+      "n_heats": 10,
+      "n_rows": 12377,
+      "p_exploratory": 0.013671875
+    },
+    {
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 2.1468588468451917,
+      "reference_mae": 2.5224574766535732,
+      "delta": -0.3755986298083818,
+      "wins": 7,
+      "losses": 2,
+      "n_heats": 9,
+      "n_rows": 9471,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 2.0334798641607983,
+      "reference_mae": 2.071516850221266,
+      "delta": -0.038036986060467286,
+      "wins": 6,
+      "losses": 0,
+      "n_heats": 9,
+      "n_rows": 12256,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 1.3159159025789624,
+      "reference_mae": 1.5096534401617576,
+      "delta": -0.1937375375827948,
+      "wins": 6,
+      "losses": 0,
+      "n_heats": 6,
+      "n_rows": 2254,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 1.9657089347690058,
+      "reference_mae": 2.0054860718094925,
+      "delta": -0.03977713704048681,
+      "wins": 6,
+      "losses": 0,
+      "n_heats": 9,
+      "n_rows": 11725,
+      "p_exploratory": 0.03125
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 2.1468588468451917,
+      "reference_mae": 2.1462759587992988,
+      "delta": 0.0005828880458930522,
+      "wins": 0,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 9471,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 2.0334798641607983,
+      "reference_mae": 2.229525224269805,
+      "delta": -0.19604536010900628,
+      "wins": 7,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 12256,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 1.3159159025789624,
+      "reference_mae": 1.6595807060431087,
+      "delta": -0.34366480346414613,
+      "wins": 6,
+      "losses": 0,
+      "n_heats": 6,
+      "n_rows": 2254,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 1.9657089347690058,
+      "reference_mae": 2.1756656479728758,
+      "delta": -0.20995671320386988,
+      "wins": 7,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 11725,
+      "p_exploratory": 0.0703125
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 2.1468588468451917,
+      "reference_mae": 2.369331834806183,
+      "delta": -0.22247298796099146,
+      "wins": 5,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 9471,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 2.0334798641607983,
+      "reference_mae": 2.3984743667410533,
+      "delta": -0.36499450258025457,
+      "wins": 8,
+      "losses": 1,
+      "n_heats": 9,
+      "n_rows": 12256,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 1.3159159025789624,
+      "reference_mae": 1.3506958289551199,
+      "delta": -0.034779926376157316,
+      "wins": 1,
+      "losses": 5,
+      "n_heats": 6,
+      "n_rows": 2254,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 1.9657089347690058,
+      "reference_mae": 2.2836906960180774,
+      "delta": -0.3179817612490716,
+      "wins": 7,
+      "losses": 2,
+      "n_heats": 9,
+      "n_rows": 11725,
+      "p_exploratory": 0.02734375
+    },
+    {
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "other_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 2.1468588468451917,
+      "reference_mae": 2.5224574766535732,
+      "delta": -0.3755986298083818,
+      "wins": 7,
+      "losses": 2,
+      "n_heats": 9,
+      "n_rows": 9471,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 3.922330506829092,
+      "reference_mae": 6.374380189380314,
+      "delta": -2.4520496825512215,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 711,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 3.5517144204822944,
+      "reference_mae": 6.225652034430022,
+      "delta": -2.6739376139477273,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 652,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_no_reliability",
+      "mae": 3.5517144204822944,
+      "reference_mae": 6.225652034430022,
+      "delta": -2.6739376139477273,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 652,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 3.922330506829092,
+      "reference_mae": 6.758495563279288,
+      "delta": -2.836165056450196,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 711,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 3.5517144204822944,
+      "reference_mae": 6.512938687954802,
+      "delta": -2.9612242674725073,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 652,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_inner",
+      "mae": 3.5517144204822944,
+      "reference_mae": 6.512938687954802,
+      "delta": -2.9612242674725073,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 652,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 3.922330506829092,
+      "reference_mae": 5.4051030621108795,
+      "delta": -1.4827725552817874,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 711,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "low_reliability_matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 3.5517144204822944,
+      "reference_mae": 5.037076619962869,
+      "delta": -1.485362199480575,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 652,
+      "p_exploratory": null
+    },
+    {
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "reference": "v3_static_equal",
+      "mae": 3.5517144204822944,
+      "reference_mae": 5.037076619962869,
+      "delta": -1.485362199480575,
+      "wins": 1,
+      "losses": 0,
+      "n_heats": 1,
+      "n_rows": 652,
+      "p_exploratory": null
+    }
+  ],
+  "folds": [
+    {
+      "species": "CO",
+      "heat": "h01",
+      "lead_s": 29.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.75,
+        0.25
+      ],
+      "inner_mae": [
+        7.160833154385857,
+        6.9140915385046755,
+        6.740608038101315,
+        6.660266880449487,
+        6.671665670301671,
+        7.430162324526514,
+        7.17313292702915,
+        6.976343582239294,
+        6.837236917652369,
+        8.184186195986312,
+        7.899779145644192,
+        7.669051998354515,
+        9.375197371092563,
+        9.08235454589729,
+        10.946892482252814
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 7.792134783328481,
+            "rmse": 9.981605828783877,
+            "coverage": 1.0,
+            "n": 1420
+          },
+          "matched": {
+            "mae": 8.12739264682325,
+            "rmse": 10.19564003603476,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          },
+          "other_reliability_matched": {
+            "mae": 8.12739264682325,
+            "rmse": 10.19564003603476,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 7.792135512235024,
+            "rmse": 9.981606325774736,
+            "coverage": 1.0,
+            "n": 1420
+          },
+          "matched": {
+            "mae": 8.12739340732824,
+            "rmse": 10.195640543684936,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          },
+          "other_reliability_matched": {
+            "mae": 8.12739340732824,
+            "rmse": 10.195640543684936,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 7.641117833299425,
+            "rmse": 9.773638225988494,
+            "coverage": 1.0,
+            "n": 1420
+          },
+          "matched": {
+            "mae": 7.969829039886249,
+            "rmse": 9.983211992819472,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          },
+          "other_reliability_matched": {
+            "mae": 7.969829039886249,
+            "rmse": 9.983211992819472,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 9.388178981190865,
+            "rmse": 11.86922306250619,
+            "coverage": 1.0,
+            "n": 1420
+          },
+          "matched": {
+            "mae": 9.792626122917728,
+            "rmse": 12.123741616382967,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          },
+          "other_reliability_matched": {
+            "mae": 9.792626122917728,
+            "rmse": 12.123741616382967,
+            "coverage": 0.9584507042253522,
+            "n": 1361
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h02",
+      "lead_s": 37.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "inner_mae": [
+        6.517119503248375,
+        6.378049153804712,
+        6.3096891826663,
+        6.325439937697933,
+        6.446495546204947,
+        6.920327795772283,
+        6.7791951192821704,
+        6.698700319648656,
+        6.68283109636231,
+        7.890002405404055,
+        7.7274261225542205,
+        7.6165699397879045,
+        9.230254693747446,
+        9.052478086618203,
+        10.926443489172307
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 6.408274099378646,
+            "rmse": 8.127957342346635,
+            "coverage": 1.0,
+            "n": 1236
+          },
+          "matched": {
+            "mae": 6.722614092465594,
+            "rmse": 8.32908126738183,
+            "coverage": 0.9522653721682848,
+            "n": 1177
+          },
+          "low_reliability_matched": {
+            "mae": 5.691528561851095,
+            "rmse": 5.982200938166135,
+            "coverage": 0.020226537216828478,
+            "n": 25
+          },
+          "other_reliability_matched": {
+            "mae": 6.744990080543167,
+            "rmse": 8.372722162734046,
+            "coverage": 0.9320388349514563,
+            "n": 1152
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 6.408274099378646,
+            "rmse": 8.127957342346635,
+            "coverage": 1.0,
+            "n": 1236
+          },
+          "matched": {
+            "mae": 6.722614092465594,
+            "rmse": 8.32908126738183,
+            "coverage": 0.9522653721682848,
+            "n": 1177
+          },
+          "low_reliability_matched": {
+            "mae": 5.691528561851095,
+            "rmse": 5.982200938166135,
+            "coverage": 0.020226537216828478,
+            "n": 25
+          },
+          "other_reliability_matched": {
+            "mae": 6.744990080543167,
+            "rmse": 8.372722162734046,
+            "coverage": 0.9320388349514563,
+            "n": 1152
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 6.616109035125144,
+            "rmse": 8.289982815456838,
+            "coverage": 1.0,
+            "n": 1236
+          },
+          "matched": {
+            "mae": 6.94086726203456,
+            "rmse": 8.49512004150693,
+            "coverage": 0.9522653721682848,
+            "n": 1177
+          },
+          "low_reliability_matched": {
+            "mae": 8.08773154679113,
+            "rmse": 8.229752217675921,
+            "coverage": 0.020226537216828478,
+            "n": 25
+          },
+          "other_reliability_matched": {
+            "mae": 6.915978714188281,
+            "rmse": 8.50078705508898,
+            "coverage": 0.9320388349514563,
+            "n": 1152
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 7.874715163134723,
+            "rmse": 9.525392617363543,
+            "coverage": 1.0,
+            "n": 1236
+          },
+          "matched": {
+            "mae": 8.262564096545896,
+            "rmse": 9.761128180075934,
+            "coverage": 0.9522653721682848,
+            "n": 1177
+          },
+          "low_reliability_matched": {
+            "mae": 6.644881985900877,
+            "rmse": 6.734209965975029,
+            "coverage": 0.020226537216828478,
+            "n": 25
+          },
+          "other_reliability_matched": {
+            "mae": 8.297670045127601,
+            "rmse": 9.816474649888814,
+            "coverage": 0.9320388349514563,
+            "n": 1152
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h03",
+      "lead_s": 36.0,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        6.4801691757544955,
+        6.441742537586368,
+        6.513510986908536,
+        6.70079271385529,
+        7.033593563685445,
+        6.7323486344878605,
+        6.670032130404933,
+        6.714044444333158,
+        6.887180388870217,
+        7.4128232960710285,
+        7.314759074220746,
+        7.32855945674936,
+        8.557921487481162,
+        8.427190175188434,
+        10.055637889017902
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 7.253231615252264,
+            "rmse": 9.512409064987104,
+            "coverage": 1.0,
+            "n": 1341
+          },
+          "matched": {
+            "mae": 7.576079248091487,
+            "rmse": 9.728547717252342,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          },
+          "other_reliability_matched": {
+            "mae": 7.576079248091487,
+            "rmse": 9.728547717252342,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 7.253231615252264,
+            "rmse": 9.512409064987104,
+            "coverage": 1.0,
+            "n": 1341
+          },
+          "matched": {
+            "mae": 7.576079248091487,
+            "rmse": 9.728547717252342,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          },
+          "other_reliability_matched": {
+            "mae": 7.576079248091487,
+            "rmse": 9.728547717252342,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 6.948559177480757,
+            "rmse": 9.085310568894883,
+            "coverage": 1.0,
+            "n": 1341
+          },
+          "matched": {
+            "mae": 7.257385223870275,
+            "rmse": 9.291718271944042,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          },
+          "other_reliability_matched": {
+            "mae": 7.257385223870275,
+            "rmse": 9.291718271944042,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 9.273425726721493,
+            "rmse": 11.173543771722114,
+            "coverage": 1.0,
+            "n": 1341
+          },
+          "matched": {
+            "mae": 9.68924641149261,
+            "rmse": 11.427519611814978,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          },
+          "other_reliability_matched": {
+            "mae": 9.68924641149261,
+            "rmse": 11.427519611814978,
+            "coverage": 0.9560029828486204,
+            "n": 1282
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h04",
+      "lead_s": 36.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.75,
+        0.25
+      ],
+      "inner_mae": [
+        7.186900853661383,
+        6.910190521303411,
+        6.724253393274741,
+        6.629105796903897,
+        6.64728651982926,
+        7.610682595683983,
+        7.316812352335613,
+        7.081796474059882,
+        6.915995343650128,
+        8.498669637947451,
+        8.189951039643507,
+        7.926839150859568,
+        9.747157721232746,
+        9.424652614507929,
+        11.338425637428841
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 5.544602001382567,
+            "rmse": 7.8848697836203785,
+            "coverage": 1.0,
+            "n": 1347
+          },
+          "matched": {
+            "mae": 5.788076676170385,
+            "rmse": 8.063109881325195,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          },
+          "other_reliability_matched": {
+            "mae": 5.788076676170385,
+            "rmse": 8.063109881325195,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 5.544602001382567,
+            "rmse": 7.8848697836203785,
+            "coverage": 1.0,
+            "n": 1347
+          },
+          "matched": {
+            "mae": 5.788076676170385,
+            "rmse": 8.063109881325195,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          },
+          "other_reliability_matched": {
+            "mae": 5.788076676170385,
+            "rmse": 8.063109881325195,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 5.276106381896634,
+            "rmse": 7.528288834647616,
+            "coverage": 1.0,
+            "n": 1347
+          },
+          "matched": {
+            "mae": 5.5072819561024104,
+            "rmse": 7.698437678750437,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          },
+          "other_reliability_matched": {
+            "mae": 5.5072819561024104,
+            "rmse": 7.698437678750437,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 6.085812356133194,
+            "rmse": 7.8327527537150585,
+            "coverage": 1.0,
+            "n": 1347
+          },
+          "matched": {
+            "mae": 6.35407849903459,
+            "rmse": 8.009810341898312,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          },
+          "other_reliability_matched": {
+            "mae": 6.35407849903459,
+            "rmse": 8.009810341898312,
+            "coverage": 0.9561989606533037,
+            "n": 1288
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h05",
+      "lead_s": 35.5,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "inner_mae": [
+        5.494735685979889,
+        5.426848631755259,
+        5.412062401658272,
+        5.462814546538755,
+        5.579134739901409,
+        6.078409758768412,
+        5.98362708610235,
+        5.963616730214187,
+        6.011187975374185,
+        7.397876530206909,
+        7.307604876121996,
+        7.271189033627626,
+        9.176289356869324,
+        9.075536924374113,
+        11.173176074688756
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 8.75221535013381,
+            "rmse": 12.819287406679182,
+            "coverage": 1.0,
+            "n": 704
+          },
+          "matched": {
+            "mae": 8.997772242478366,
+            "rmse": 13.24295528712463,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          },
+          "low_reliability_matched": {
+            "mae": 8.997772242478366,
+            "rmse": 13.24295528712463,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 12.668481589970332,
+            "rmse": 17.65976942027564,
+            "coverage": 1.0,
+            "n": 704
+          },
+          "matched": {
+            "mae": 13.272270587974356,
+            "rmse": 18.34133276561439,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          },
+          "low_reliability_matched": {
+            "mae": 13.272270587974356,
+            "rmse": 18.34133276561439,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 14.09965039087379,
+            "rmse": 18.561618725477068,
+            "coverage": 1.0,
+            "n": 704
+          },
+          "matched": {
+            "mae": 14.834352503999213,
+            "rmse": 19.28882566267462,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          },
+          "low_reliability_matched": {
+            "mae": 14.834352503999213,
+            "rmse": 19.28882566267462,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 10.116398382890955,
+            "rmse": 14.32951206503714,
+            "coverage": 1.0,
+            "n": 704
+          },
+          "matched": {
+            "mae": 10.486741010014848,
+            "rmse": 14.836681255442095,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          },
+          "low_reliability_matched": {
+            "mae": 10.486741010014848,
+            "rmse": 14.836681255442095,
+            "coverage": 0.9161931818181818,
+            "n": 645
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h06",
+      "lead_s": 35.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.75,
+        0.25
+      ],
+      "inner_mae": [
+        7.371753562292164,
+        7.059199298295831,
+        6.845102115505908,
+        6.753497292022512,
+        6.8288337073818814,
+        7.58289630538972,
+        7.239282549073811,
+        6.9879287327362505,
+        6.874789332179299,
+        8.1899190389281,
+        7.853581527000902,
+        7.601578269017401,
+        9.154693223082933,
+        8.830752115280497,
+        10.456156015223511
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 3.9850589026960823,
+            "rmse": 4.888513874458435,
+            "coverage": 1.0,
+            "n": 1272
+          },
+          "matched": {
+            "mae": 4.167811870636971,
+            "rmse": 5.003684039567447,
+            "coverage": 0.9536163522012578,
+            "n": 1213
+          },
+          "low_reliability_matched": {
+            "mae": 4.481278946940444,
+            "rmse": 5.149295682459975,
+            "coverage": 0.5927672955974843,
+            "n": 754
+          },
+          "other_reliability_matched": {
+            "mae": 3.6528790263388906,
+            "rmse": 4.754818301492567,
+            "coverage": 0.3608490566037736,
+            "n": 459
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 3.9850589026960823,
+            "rmse": 4.888513874458435,
+            "coverage": 1.0,
+            "n": 1272
+          },
+          "matched": {
+            "mae": 4.167811870636971,
+            "rmse": 5.003684039567447,
+            "coverage": 0.9536163522012578,
+            "n": 1213
+          },
+          "low_reliability_matched": {
+            "mae": 4.481278946940444,
+            "rmse": 5.149295682459975,
+            "coverage": 0.5927672955974843,
+            "n": 754
+          },
+          "other_reliability_matched": {
+            "mae": 3.6528790263388906,
+            "rmse": 4.754818301492567,
+            "coverage": 0.3608490566037736,
+            "n": 459
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 3.8031600001482664,
+            "rmse": 4.714080179714814,
+            "coverage": 1.0,
+            "n": 1272
+          },
+          "matched": {
+            "mae": 3.977065453455748,
+            "rmse": 4.824973126704358,
+            "coverage": 0.9536163522012578,
+            "n": 1213
+          },
+          "low_reliability_matched": {
+            "mae": 4.125445272776855,
+            "rmse": 4.688146041772652,
+            "coverage": 0.5927672955974843,
+            "n": 754
+          },
+          "other_reliability_matched": {
+            "mae": 3.7333216979696604,
+            "rmse": 5.0416854322299995,
+            "coverage": 0.3608490566037736,
+            "n": 459
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 5.457141903590901,
+            "rmse": 7.176194345877099,
+            "coverage": 1.0,
+            "n": 1272
+          },
+          "matched": {
+            "mae": 5.711496600346953,
+            "rmse": 7.347075450590988,
+            "coverage": 0.9536163522012578,
+            "n": 1213
+          },
+          "low_reliability_matched": {
+            "mae": 5.40885262668415,
+            "rmse": 6.850977698770974,
+            "coverage": 0.5927672955974843,
+            "n": 754
+          },
+          "other_reliability_matched": {
+            "mae": 6.208650317431383,
+            "rmse": 8.096300802511537,
+            "coverage": 0.3608490566037736,
+            "n": 459
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h07",
+      "lead_s": 29.0,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.75,
+        0.25
+      ],
+      "inner_mae": [
+        7.274873823311489,
+        6.938567859815319,
+        6.701589631202365,
+        6.607094143146845,
+        6.750710572607812,
+        7.352660387654528,
+        7.038729695283347,
+        6.873173312567981,
+        6.905358330553188,
+        8.07464435370722,
+        7.837497713593359,
+        7.712789377759092,
+        9.29409662958209,
+        9.092635868416478,
+        10.947579196468592
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 5.33756186082048,
+            "rmse": 9.127470513309454,
+            "coverage": 1.0,
+            "n": 1497
+          },
+          "matched": {
+            "mae": 5.556446526876395,
+            "rmse": 9.312834534528937,
+            "coverage": 0.9605878423513694,
+            "n": 1438
+          },
+          "low_reliability_matched": {
+            "mae": 3.4453646396342616,
+            "rmse": 4.178326902871641,
+            "coverage": 0.24114896459585838,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 6.264060789916702,
+            "rmse": 10.485593934556748,
+            "coverage": 0.7194388777555111,
+            "n": 1077
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 5.433802803055202,
+            "rmse": 9.411449236349533,
+            "coverage": 1.0,
+            "n": 1497
+          },
+          "matched": {
+            "mae": 5.656636158674295,
+            "rmse": 9.602580413603194,
+            "coverage": 0.9605878423513694,
+            "n": 1438
+          },
+          "low_reliability_matched": {
+            "mae": 3.4453646396342616,
+            "rmse": 4.178326902871641,
+            "coverage": 0.24114896459585838,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 6.397833018816776,
+            "rmse": 10.828915420522845,
+            "coverage": 0.7194388777555111,
+            "n": 1077
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 5.455148396358372,
+            "rmse": 9.641397087798733,
+            "coverage": 1.0,
+            "n": 1497
+          },
+          "matched": {
+            "mae": 5.678857544748598,
+            "rmse": 9.837198139798748,
+            "coverage": 0.9605878423513694,
+            "n": 1438
+          },
+          "low_reliability_matched": {
+            "mae": 3.580524190774674,
+            "rmse": 4.2200450948828685,
+            "coverage": 0.24114896459585838,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 6.382198622543014,
+            "rmse": 11.10124597120369,
+            "coverage": 0.7194388777555111,
+            "n": 1077
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 5.569954161559963,
+            "rmse": 9.36643852049009,
+            "coverage": 1.0,
+            "n": 1497
+          },
+          "matched": {
+            "mae": 5.798373699482103,
+            "rmse": 9.556655601743653,
+            "coverage": 0.9605878423513694,
+            "n": 1438
+          },
+          "low_reliability_matched": {
+            "mae": 3.008419919847971,
+            "rmse": 3.615627170399363,
+            "coverage": 0.24114896459585838,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 6.733539265357609,
+            "rmse": 10.842537786418333,
+            "coverage": 0.7194388777555111,
+            "n": 1077
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h08",
+      "lead_s": 36.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        6.98220732022088,
+        6.899069870899288,
+        6.92224812237144,
+        7.051833014187597,
+        7.29442540065372,
+        7.1716197984995995,
+        7.05017869275783,
+        7.045830664991887,
+        7.15677947823238,
+        7.897536593501038,
+        7.735425806640379,
+        7.68315451423705,
+        9.026670151902536,
+        8.855652534485795,
+        10.48206181614491
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 3.2033726890570673,
+            "rmse": 5.228212301572692,
+            "coverage": 1.0,
+            "n": 1300
+          },
+          "matched": {
+            "mae": 3.343551755772188,
+            "rmse": 5.350504855578362,
+            "coverage": 0.9546153846153846,
+            "n": 1241
+          },
+          "low_reliability_matched": {
+            "mae": 0.7860527683912363,
+            "rmse": 0.9867667911932915,
+            "coverage": 0.23,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 4.155326912064018,
+            "rmse": 6.116012860749956,
+            "coverage": 0.7246153846153847,
+            "n": 942
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 3.2033726890570673,
+            "rmse": 5.228212301572692,
+            "coverage": 1.0,
+            "n": 1300
+          },
+          "matched": {
+            "mae": 3.343551755772188,
+            "rmse": 5.350504855578362,
+            "coverage": 0.9546153846153846,
+            "n": 1241
+          },
+          "low_reliability_matched": {
+            "mae": 0.7860527683912363,
+            "rmse": 0.9867667911932915,
+            "coverage": 0.23,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 4.155326912064018,
+            "rmse": 6.116012860749956,
+            "coverage": 0.7246153846153847,
+            "n": 942
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 3.4772458406469218,
+            "rmse": 4.777556042571759,
+            "coverage": 1.0,
+            "n": 1300
+          },
+          "matched": {
+            "mae": 3.6304454681547904,
+            "rmse": 4.889208946210258,
+            "coverage": 0.9546153846153846,
+            "n": 1241
+          },
+          "low_reliability_matched": {
+            "mae": 1.5062803431611704,
+            "rmse": 2.0650312782903026,
+            "coverage": 0.23,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 4.304676224389495,
+            "rmse": 5.489835615728746,
+            "coverage": 0.7246153846153847,
+            "n": 942
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 4.347369070103053,
+            "rmse": 5.566466772446419,
+            "coverage": 1.0,
+            "n": 1300
+          },
+          "matched": {
+            "mae": 4.541936361219232,
+            "rmse": 5.6967397859291395,
+            "coverage": 0.9546153846153846,
+            "n": 1241
+          },
+          "low_reliability_matched": {
+            "mae": 3.6606335305861504,
+            "rmse": 4.121308696551969,
+            "coverage": 0.23,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 4.821670486866037,
+            "rmse": 6.112481505989979,
+            "coverage": 0.7246153846153847,
+            "n": 942
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h09",
+      "lead_s": 37.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        6.727378421515487,
+        6.613040275359093,
+        6.643222861671877,
+        6.796773767954047,
+        7.079076682706393,
+        7.103717730674045,
+        6.922378103716785,
+        6.909512220715124,
+        7.020350500222524,
+        7.923613488116784,
+        7.7380437777657205,
+        7.670853976047076,
+        9.108379385450402,
+        8.912922906018336,
+        10.591490050477965
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 3.0520306607145056,
+            "rmse": 4.302351852501231,
+            "coverage": 1.0,
+            "n": 1384
+          },
+          "matched": {
+            "mae": 3.169200327870849,
+            "rmse": 4.395645679439371,
+            "coverage": 0.9573699421965318,
+            "n": 1325
+          },
+          "low_reliability_matched": {
+            "mae": 3.157466134092136,
+            "rmse": 4.427824768318232,
+            "coverage": 0.3554913294797688,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 3.176130968133907,
+            "rmse": 4.3765284021912905,
+            "coverage": 0.601878612716763,
+            "n": 833
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 3.0520306607145056,
+            "rmse": 4.302351852501231,
+            "coverage": 1.0,
+            "n": 1384
+          },
+          "matched": {
+            "mae": 3.169200327870849,
+            "rmse": 4.395645679439371,
+            "coverage": 0.9573699421965318,
+            "n": 1325
+          },
+          "low_reliability_matched": {
+            "mae": 3.157466134092136,
+            "rmse": 4.427824768318232,
+            "coverage": 0.3554913294797688,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 3.176130968133907,
+            "rmse": 4.3765284021912905,
+            "coverage": 0.601878612716763,
+            "n": 833
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 3.3037038411513264,
+            "rmse": 4.472500638033774,
+            "coverage": 1.0,
+            "n": 1384
+          },
+          "matched": {
+            "mae": 3.4320800876629707,
+            "rmse": 4.569596650280051,
+            "coverage": 0.9573699421965318,
+            "n": 1325
+          },
+          "low_reliability_matched": {
+            "mae": 3.734283368230481,
+            "rmse": 4.5048380728079,
+            "coverage": 0.3554913294797688,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 3.2535878739304187,
+            "rmse": 4.607417872863952,
+            "coverage": 0.601878612716763,
+            "n": 833
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 4.1330780330349395,
+            "rmse": 5.128277710519366,
+            "coverage": 1.0,
+            "n": 1384
+          },
+          "matched": {
+            "mae": 4.298384903939892,
+            "rmse": 5.239993581320733,
+            "coverage": 0.9573699421965318,
+            "n": 1325
+          },
+          "low_reliability_matched": {
+            "mae": 5.735231962919323,
+            "rmse": 6.560253013936829,
+            "coverage": 0.3554913294797688,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 3.449730938732353,
+            "rmse": 4.272678553465406,
+            "coverage": 0.601878612716763,
+            "n": 833
+          }
+        }
+      }
+    },
+    {
+      "species": "CO",
+      "heat": "h10",
+      "lead_s": 37.5,
+      "normal_fusion": false,
+      "weight": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "inner_mae": [
+        6.924075631759894,
+        6.7913882816150295,
+        6.736969544713166,
+        6.771201005221172,
+        6.89949330276146,
+        7.297480572711052,
+        7.142955313038478,
+        7.0635063882079185,
+        7.0599769262894405,
+        8.157010609033014,
+        7.987192141052507,
+        7.8938266018516146,
+        9.387232836958276,
+        9.22282341183143,
+        10.9346989498477
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 5.042080267940973,
+            "rmse": 6.240537079268452,
+            "coverage": 1.0,
+            "n": 1386
+          },
+          "matched": {
+            "mae": 5.263446308489969,
+            "rmse": 6.377728386717686,
+            "coverage": 0.9574314574314574,
+            "n": 1327
+          },
+          "low_reliability_matched": {
+            "mae": 4.178688865172856,
+            "rmse": 5.059305526947048,
+            "coverage": 0.21933621933621933,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 5.585798471508935,
+            "rmse": 6.71984582808291,
+            "coverage": 0.7380952380952381,
+            "n": 1023
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 5.042080267940973,
+            "rmse": 6.240537079268452,
+            "coverage": 1.0,
+            "n": 1386
+          },
+          "matched": {
+            "mae": 5.263446308489969,
+            "rmse": 6.377728386717686,
+            "coverage": 0.9574314574314574,
+            "n": 1327
+          },
+          "low_reliability_matched": {
+            "mae": 4.178688865172856,
+            "rmse": 5.059305526947048,
+            "coverage": 0.21933621933621933,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 5.585798471508935,
+            "rmse": 6.71984582808291,
+            "coverage": 0.7380952380952381,
+            "n": 1023
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 4.344835216673868,
+            "rmse": 5.429572373058922,
+            "coverage": 1.0,
+            "n": 1386
+          },
+          "matched": {
+            "mae": 4.535200912064794,
+            "rmse": 5.548926896116632,
+            "coverage": 0.9574314574314574,
+            "n": 1327
+          },
+          "low_reliability_matched": {
+            "mae": 4.096130865105144,
+            "rmse": 4.9964009063564925,
+            "coverage": 0.21933621933621933,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 4.665677250555246,
+            "rmse": 5.702810083729206,
+            "coverage": 0.7380952380952381,
+            "n": 1023
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 2.888717065380135,
+            "rmse": 3.6521996734158955,
+            "coverage": 1.0,
+            "n": 1386
+          },
+          "matched": {
+            "mae": 3.014342014029289,
+            "rmse": 3.732454564702744,
+            "coverage": 0.9574314574314574,
+            "n": 1327
+          },
+          "low_reliability_matched": {
+            "mae": 3.356169581806938,
+            "rmse": 4.057342057989149,
+            "coverage": 0.21933621933621933,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 2.9127627563514737,
+            "rmse": 3.630309788473818,
+            "coverage": 0.7380952380952381,
+            "n": 1023
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h01",
+      "lead_s": 30.5,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "inner_mae": [
+        2.40212810273154,
+        2.552467209631457,
+        2.8029078249178867,
+        3.1507888440643312,
+        3.55250672178182,
+        2.5497953072474733,
+        2.7180739828958043,
+        2.9327503169782574,
+        3.1989853648963207,
+        2.8204368222618785,
+        3.0010540074551724,
+        3.212537463079471,
+        3.156541270512146,
+        3.3410622212841807,
+        3.5446356491621653
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 3.007333688055527,
+            "rmse": 3.7418279551528135,
+            "coverage": 1.0,
+            "n": 1418
+          },
+          "matched": {
+            "mae": 3.0796312742967356,
+            "rmse": 3.80286022362846,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          },
+          "other_reliability_matched": {
+            "mae": 3.0796312742967356,
+            "rmse": 3.80286022362846,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 3.007333222021755,
+            "rmse": 3.7418279083864334,
+            "coverage": 1.0,
+            "n": 1418
+          },
+          "matched": {
+            "mae": 3.0796307880304443,
+            "rmse": 3.8028601756148923,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          },
+          "other_reliability_matched": {
+            "mae": 3.0796307880304443,
+            "rmse": 3.8028601756148923,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 3.007333222021755,
+            "rmse": 3.7418279083864334,
+            "coverage": 1.0,
+            "n": 1418
+          },
+          "matched": {
+            "mae": 3.0796307880304443,
+            "rmse": 3.8028601756148923,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          },
+          "other_reliability_matched": {
+            "mae": 3.0796307880304443,
+            "rmse": 3.8028601756148923,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 3.0748486891343707,
+            "rmse": 3.680134739628644,
+            "coverage": 1.0,
+            "n": 1418
+          },
+          "matched": {
+            "mae": 3.033397833033162,
+            "rmse": 3.6618597793089585,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          },
+          "other_reliability_matched": {
+            "mae": 3.033397833033162,
+            "rmse": 3.6618597793089585,
+            "coverage": 0.9583921015514809,
+            "n": 1359
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h02",
+      "lead_s": 32.0,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        2.5241291053861254,
+        2.470583991593967,
+        2.4988639248218467,
+        2.5919758138416777,
+        2.7210814911371126,
+        2.610888163006843,
+        2.5651810695986783,
+        2.5554225592900606,
+        2.5843646687611646,
+        2.823639003242186,
+        2.7855621318647525,
+        2.773747541270749,
+        3.1013056724733628,
+        3.069448919710256,
+        3.437446464193348
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 1.7403854110581418,
+            "rmse": 2.269613293008475,
+            "coverage": 1.0,
+            "n": 1247
+          },
+          "matched": {
+            "mae": 1.7471274411040854,
+            "rmse": 2.2769440571649544,
+            "coverage": 0.9526864474739375,
+            "n": 1188
+          },
+          "low_reliability_matched": {
+            "mae": 1.7503070910085319,
+            "rmse": 1.7647690930907234,
+            "coverage": 0.028869286287089013,
+            "n": 36
+          },
+          "other_reliability_matched": {
+            "mae": 1.747028077044571,
+            "rmse": 2.2911053551602842,
+            "coverage": 0.9238171611868484,
+            "n": 1152
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 1.7438390689462624,
+            "rmse": 2.273409125064037,
+            "coverage": 1.0,
+            "n": 1247
+          },
+          "matched": {
+            "mae": 1.7507526190388378,
+            "rmse": 2.280915432637258,
+            "coverage": 0.9526864474739375,
+            "n": 1188
+          },
+          "low_reliability_matched": {
+            "mae": 1.8699379628553605,
+            "rmse": 1.9265881779976903,
+            "coverage": 0.028869286287089013,
+            "n": 36
+          },
+          "other_reliability_matched": {
+            "mae": 1.747028077044571,
+            "rmse": 2.2911053551602842,
+            "coverage": 0.9238171611868484,
+            "n": 1152
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 1.8582892328004845,
+            "rmse": 2.439993064511871,
+            "coverage": 1.0,
+            "n": 1247
+          },
+          "matched": {
+            "mae": 1.8410485178003804,
+            "rmse": 2.4376215810420017,
+            "coverage": 0.9526864474739375,
+            "n": 1188
+          },
+          "low_reliability_matched": {
+            "mae": 1.8101225269319465,
+            "rmse": 1.8420670870434903,
+            "coverage": 0.028869286287089013,
+            "n": 36
+          },
+          "other_reliability_matched": {
+            "mae": 1.8420149550150187,
+            "rmse": 2.45390476418941,
+            "coverage": 0.9238171611868484,
+            "n": 1152
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 2.3552955385826273,
+            "rmse": 3.1243410700681604,
+            "coverage": 1.0,
+            "n": 1247
+          },
+          "matched": {
+            "mae": 2.332120207366056,
+            "rmse": 3.131992842481404,
+            "coverage": 0.9526864474739375,
+            "n": 1188
+          },
+          "low_reliability_matched": {
+            "mae": 1.3019304783263141,
+            "rmse": 1.3311269356987316,
+            "coverage": 0.028869286287089013,
+            "n": 36
+          },
+          "other_reliability_matched": {
+            "mae": 2.3643136363985486,
+            "rmse": 3.171837073850913,
+            "coverage": 0.9238171611868484,
+            "n": 1152
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h03",
+      "lead_s": 30.0,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        2.5180646641474245,
+        2.447694314213491,
+        2.4674795370621414,
+        2.5648934239502554,
+        2.711409207574075,
+        2.6288730525138226,
+        2.5742897984705184,
+        2.5545879347919427,
+        2.581772158867767,
+        2.8663655897672595,
+        2.8179757401640577,
+        2.7989498819324745,
+        3.175491732100879,
+        3.1375525280824608,
+        3.550334798584417
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 2.1492037099377708,
+            "rmse": 2.862909213105085,
+            "coverage": 1.0,
+            "n": 1353
+          },
+          "matched": {
+            "mae": 2.161929161094064,
+            "rmse": 2.887571125542852,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "other_reliability_matched": {
+            "mae": 2.161929161094064,
+            "rmse": 2.887571125542852,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 2.1492037099377708,
+            "rmse": 2.862909213105085,
+            "coverage": 1.0,
+            "n": 1353
+          },
+          "matched": {
+            "mae": 2.161929161094064,
+            "rmse": 2.887571125542852,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "other_reliability_matched": {
+            "mae": 2.161929161094064,
+            "rmse": 2.887571125542852,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 2.193379796210993,
+            "rmse": 2.7761291364757166,
+            "coverage": 1.0,
+            "n": 1353
+          },
+          "matched": {
+            "mae": 2.1824365731379447,
+            "rmse": 2.7797286685762312,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "other_reliability_matched": {
+            "mae": 2.1824365731379447,
+            "rmse": 2.7797286685762312,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 2.614995320656355,
+            "rmse": 3.2578561358911493,
+            "coverage": 1.0,
+            "n": 1353
+          },
+          "matched": {
+            "mae": 2.5925595490626714,
+            "rmse": 3.2578347810715997,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "other_reliability_matched": {
+            "mae": 2.5925595490626714,
+            "rmse": 3.2578347810715997,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h04",
+      "lead_s": 31.5,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        2.5496256629125043,
+        2.47974401691929,
+        2.4985266599088276,
+        2.5984851393434556,
+        2.747108432132195,
+        2.617875671257914,
+        2.5596845995052706,
+        2.5445165711960964,
+        2.5718137822022427,
+        2.797051462563981,
+        2.745569967162055,
+        2.727130518689992,
+        3.040575113065852,
+        2.9938149300347576,
+        3.34608616804529
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 2.108503368349291,
+            "rmse": 2.56106716631213,
+            "coverage": 1.0,
+            "n": 1357
+          },
+          "matched": {
+            "mae": 2.0724172375704537,
+            "rmse": 2.5374123695941813,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          },
+          "other_reliability_matched": {
+            "mae": 2.0724172375704537,
+            "rmse": 2.5374123695941813,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 2.108503368349291,
+            "rmse": 2.56106716631213,
+            "coverage": 1.0,
+            "n": 1357
+          },
+          "matched": {
+            "mae": 2.0724172375704537,
+            "rmse": 2.5374123695941813,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          },
+          "other_reliability_matched": {
+            "mae": 2.0724172375704537,
+            "rmse": 2.5374123695941813,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 2.050988424732816,
+            "rmse": 2.5356932104901273,
+            "coverage": 1.0,
+            "n": 1357
+          },
+          "matched": {
+            "mae": 2.0007240087248324,
+            "rmse": 2.496819675135619,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          },
+          "other_reliability_matched": {
+            "mae": 2.0007240087248324,
+            "rmse": 2.496819675135619,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 2.394567067349743,
+            "rmse": 2.9079567562078745,
+            "coverage": 1.0,
+            "n": 1357
+          },
+          "matched": {
+            "mae": 2.348355892759586,
+            "rmse": 2.875980971844234,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          },
+          "other_reliability_matched": {
+            "mae": 2.348355892759586,
+            "rmse": 2.875980971844234,
+            "coverage": 0.9565217391304348,
+            "n": 1298
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h05",
+      "lead_s": 32.0,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "inner_mae": [
+        2.055865818509876,
+        1.9553870722843594,
+        1.9026534436634153,
+        1.9455289431503557,
+        2.098587560156386,
+        2.2310044943373857,
+        2.126624191631989,
+        2.0561152320323965,
+        2.025106609542558,
+        2.631441431349014,
+        2.5229559589397517,
+        2.4380856414271688,
+        3.129285312932498,
+        3.0149303451010727,
+        3.6890763722881754
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 3.922330506829092,
+            "rmse": 4.618380237709916,
+            "coverage": 1.0,
+            "n": 711
+          },
+          "matched": {
+            "mae": 3.5517144204822944,
+            "rmse": 4.163713527832141,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          },
+          "low_reliability_matched": {
+            "mae": 3.5517144204822944,
+            "rmse": 4.163713527832141,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 6.374380189380314,
+            "rmse": 6.896733755114348,
+            "coverage": 1.0,
+            "n": 711
+          },
+          "matched": {
+            "mae": 6.225652034430022,
+            "rmse": 6.778353942673902,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          },
+          "low_reliability_matched": {
+            "mae": 6.225652034430022,
+            "rmse": 6.778353942673902,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 6.758495563279288,
+            "rmse": 7.330703843684935,
+            "coverage": 1.0,
+            "n": 711
+          },
+          "matched": {
+            "mae": 6.512938687954802,
+            "rmse": 7.0996844498124405,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          },
+          "low_reliability_matched": {
+            "mae": 6.512938687954802,
+            "rmse": 7.0996844498124405,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 5.4051030621108795,
+            "rmse": 6.032492436562772,
+            "coverage": 1.0,
+            "n": 711
+          },
+          "matched": {
+            "mae": 5.037076619962869,
+            "rmse": 5.61136419364011,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          },
+          "low_reliability_matched": {
+            "mae": 5.037076619962869,
+            "rmse": 5.61136419364011,
+            "coverage": 0.9170182841068917,
+            "n": 652
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h06",
+      "lead_s": 31.5,
+      "normal_fusion": true,
+      "weight": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "inner_mae": [
+        3.2400833435237235,
+        3.0032844978854984,
+        2.834007293310881,
+        2.7261247477584316,
+        2.6865699675568666,
+        2.9548304821097116,
+        2.7232613435622413,
+        2.5439047498627616,
+        2.4392145251076154,
+        2.7476010900070174,
+        2.5193687919705767,
+        2.355126679494744,
+        2.6057238767783755,
+        2.4133727542983623,
+        2.609988412244927
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 2.269812065657817,
+            "rmse": 3.0934976983956317,
+            "coverage": 1.0,
+            "n": 1280
+          },
+          "matched": {
+            "mae": 2.042658455372079,
+            "rmse": 2.7398813000685815,
+            "coverage": 0.95390625,
+            "n": 1221
+          },
+          "low_reliability_matched": {
+            "mae": 1.4574495117616173,
+            "rmse": 1.7658615086335332,
+            "coverage": 0.5953125,
+            "n": 762
+          },
+          "other_reliability_matched": {
+            "mae": 3.014181799666571,
+            "rmse": 3.846132662297216,
+            "coverage": 0.35859375,
+            "n": 459
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 2.3786486180941275,
+            "rmse": 3.1990168431438097,
+            "coverage": 1.0,
+            "n": 1280
+          },
+          "matched": {
+            "mae": 2.156754104117761,
+            "rmse": 2.8640905253224007,
+            "coverage": 0.95390625,
+            "n": 1221
+          },
+          "low_reliability_matched": {
+            "mae": 1.6402720670352104,
+            "rmse": 2.057575056648913,
+            "coverage": 0.5953125,
+            "n": 762
+          },
+          "other_reliability_matched": {
+            "mae": 3.014181799666571,
+            "rmse": 3.846132662297216,
+            "coverage": 0.35859375,
+            "n": 459
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 3.6815087478781634,
+            "rmse": 4.402007776026011,
+            "coverage": 1.0,
+            "n": 1280
+          },
+          "matched": {
+            "mae": 3.637362573572663,
+            "rmse": 4.390550368549853,
+            "coverage": 0.95390625,
+            "n": 1221
+          },
+          "low_reliability_matched": {
+            "mae": 2.8980739757700333,
+            "rmse": 3.4601653190351067,
+            "coverage": 0.5953125,
+            "n": 762
+          },
+          "other_reliability_matched": {
+            "mae": 4.864678284957421,
+            "rmse": 5.603823716966049,
+            "coverage": 0.35859375,
+            "n": 459
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 3.1816657275360143,
+            "rmse": 3.8961121529020155,
+            "coverage": 1.0,
+            "n": 1280
+          },
+          "matched": {
+            "mae": 3.05597022829962,
+            "rmse": 3.7719011537644036,
+            "coverage": 0.95390625,
+            "n": 1221
+          },
+          "low_reliability_matched": {
+            "mae": 2.3947401285618954,
+            "rmse": 2.860384475076321,
+            "coverage": 0.5953125,
+            "n": 762
+          },
+          "other_reliability_matched": {
+            "mae": 4.153698629171399,
+            "rmse": 4.9257950886083774,
+            "coverage": 0.35859375,
+            "n": 459
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h07",
+      "lead_s": 30.5,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        2.461719615300862,
+        2.4063221199121076,
+        2.4235077433793832,
+        2.504146498068396,
+        2.62605470279206,
+        2.55484158937395,
+        2.4953196527410784,
+        2.4826238746041667,
+        2.5136421505393858,
+        2.808412366749197,
+        2.762121815053666,
+        2.7474087886117786,
+        3.1292162512116564,
+        3.0915563861901654,
+        3.4952560688710848
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 1.9522731881380548,
+            "rmse": 3.833117230065408,
+            "coverage": 1.0,
+            "n": 1494
+          },
+          "matched": {
+            "mae": 1.8558301723949029,
+            "rmse": 3.8094079555688007,
+            "coverage": 0.9605087014725568,
+            "n": 1435
+          },
+          "low_reliability_matched": {
+            "mae": 0.8128217807508549,
+            "rmse": 1.0149449112872724,
+            "coverage": 0.24163319946452477,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 2.206413067537828,
+            "rmse": 4.3638368429529635,
+            "coverage": 0.7188755020080321,
+            "n": 1074
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 1.9957820895175389,
+            "rmse": 3.8391942963405263,
+            "coverage": 1.0,
+            "n": 1494
+          },
+          "matched": {
+            "mae": 1.9011279414966098,
+            "rmse": 3.815773985658801,
+            "coverage": 0.9605087014725568,
+            "n": 1435
+          },
+          "low_reliability_matched": {
+            "mae": 1.008489293943526,
+            "rmse": 1.2523359578238582,
+            "coverage": 0.24163319946452477,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 2.201167561391082,
+            "rmse": 4.350519080152857,
+            "coverage": 0.7188755020080321,
+            "n": 1074
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 2.047697652832203,
+            "rmse": 3.9433448934972515,
+            "coverage": 1.0,
+            "n": 1494
+          },
+          "matched": {
+            "mae": 1.9517049317199642,
+            "rmse": 3.9221448223943036,
+            "coverage": 0.9605087014725568,
+            "n": 1435
+          },
+          "low_reliability_matched": {
+            "mae": 0.8847615616199516,
+            "rmse": 1.1171686596456503,
+            "coverage": 0.24163319946452477,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 2.3103330104965982,
+            "rmse": 4.487139594813902,
+            "coverage": 0.7188755020080321,
+            "n": 1074
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 2.532726674150688,
+            "rmse": 4.386074777562655,
+            "coverage": 1.0,
+            "n": 1494
+          },
+          "matched": {
+            "mae": 2.3383094330013696,
+            "rmse": 4.214035360093179,
+            "coverage": 0.9605087014725568,
+            "n": 1435
+          },
+          "low_reliability_matched": {
+            "mae": 0.7842111702129754,
+            "rmse": 0.9297099960486362,
+            "coverage": 0.24163319946452477,
+            "n": 361
+          },
+          "other_reliability_matched": {
+            "mae": 2.860683243864135,
+            "rmse": 4.841128759064555,
+            "coverage": 0.7188755020080321,
+            "n": 1074
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h08",
+      "lead_s": 31.5,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.25,
+        0.75
+      ],
+      "inner_mae": [
+        2.650756511816734,
+        2.5859826690885557,
+        2.6058560010020537,
+        2.692696871219499,
+        2.8244018164974034,
+        2.7827697692486133,
+        2.71333517323138,
+        2.6876095926316395,
+        2.7034484769053773,
+        3.0510817180360075,
+        2.9900641053438837,
+        2.9586022378983103,
+        3.379353578140956,
+        3.322454416055558,
+        3.7570881775158793
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 1.1841981913277526,
+            "rmse": 1.7546420260145388,
+            "coverage": 1.0,
+            "n": 1310
+          },
+          "matched": {
+            "mae": 1.0229794845086173,
+            "rmse": 1.4427364510323504,
+            "coverage": 0.9549618320610687,
+            "n": 1251
+          },
+          "low_reliability_matched": {
+            "mae": 0.4952453947486193,
+            "rmse": 0.6377976346780035,
+            "coverage": 0.22824427480916032,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 1.1887279013555077,
+            "rmse": 1.6147667805730608,
+            "coverage": 0.7267175572519083,
+            "n": 952
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 1.257117231625454,
+            "rmse": 1.7959420171413318,
+            "coverage": 1.0,
+            "n": 1310
+          },
+          "matched": {
+            "mae": 1.0993375522863864,
+            "rmse": 1.4950061501452536,
+            "coverage": 0.9549618320610687,
+            "n": 1251
+          },
+          "low_reliability_matched": {
+            "mae": 0.8147234642803546,
+            "rmse": 1.0243297314690731,
+            "coverage": 0.22824427480916032,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 1.1887279013555077,
+            "rmse": 1.6147667805730608,
+            "coverage": 0.7267175572519083,
+            "n": 952
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 1.2233055984526358,
+            "rmse": 1.7633257610339685,
+            "coverage": 1.0,
+            "n": 1310
+          },
+          "matched": {
+            "mae": 1.0606581961187755,
+            "rmse": 1.4620415761353267,
+            "coverage": 0.9549618320610687,
+            "n": 1251
+          },
+          "low_reliability_matched": {
+            "mae": 0.6400283190806284,
+            "rmse": 0.8165260755860334,
+            "coverage": 0.22824427480916032,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 1.1927677898523952,
+            "rmse": 1.6123039238824102,
+            "coverage": 0.7267175572519083,
+            "n": 952
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 1.4216115484064165,
+            "rmse": 2.171455325386931,
+            "coverage": 1.0,
+            "n": 1310
+          },
+          "matched": {
+            "mae": 1.13356799218919,
+            "rmse": 1.4462443833479048,
+            "coverage": 0.9549618320610687,
+            "n": 1251
+          },
+          "low_reliability_matched": {
+            "mae": 0.4722329206255515,
+            "rmse": 0.5642063894146072,
+            "coverage": 0.22824427480916032,
+            "n": 299
+          },
+          "other_reliability_matched": {
+            "mae": 1.341277221598358,
+            "rmse": 1.6274431592282887,
+            "coverage": 0.7267175572519083,
+            "n": 952
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h09",
+      "lead_s": 30.0,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "inner_mae": [
+        2.5815113324829473,
+        2.7539223133705963,
+        3.02550341402228,
+        3.3922055105003848,
+        3.812916643068059,
+        2.695278201204633,
+        2.8928447115964473,
+        3.1387735844945857,
+        3.434996436236716,
+        2.9526588946030135,
+        3.163427333482571,
+        3.4050426895016415,
+        3.2752554243424434,
+        3.4902253988828753,
+        3.6573521739244317
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 2.3540951274813606,
+            "rmse": 2.9190433418553687,
+            "coverage": 1.0,
+            "n": 1399
+          },
+          "matched": {
+            "mae": 2.2364638371156125,
+            "rmse": 2.769284816358935,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "low_reliability_matched": {
+            "mae": 2.0761661890626666,
+            "rmse": 2.392246283119323,
+            "coverage": 0.3516797712651894,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 2.3294667178255763,
+            "rmse": 2.9661492424982203,
+            "coverage": 0.6061472480343102,
+            "n": 848
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 2.4553117095444748,
+            "rmse": 2.9936372575809993,
+            "coverage": 1.0,
+            "n": 1399
+          },
+          "matched": {
+            "mae": 2.3421369701800123,
+            "rmse": 2.851211629827208,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "low_reliability_matched": {
+            "mae": 2.3639751287096105,
+            "rmse": 2.641394736973542,
+            "coverage": 0.3516797712651894,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 2.3294667178255763,
+            "rmse": 2.9661492424982203,
+            "coverage": 0.6061472480343102,
+            "n": 848
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 2.4553117095444748,
+            "rmse": 2.9936372575809993,
+            "coverage": 1.0,
+            "n": 1399
+          },
+          "matched": {
+            "mae": 2.3421369701800123,
+            "rmse": 2.851211629827208,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "low_reliability_matched": {
+            "mae": 2.3639751287096105,
+            "rmse": 2.641394736973542,
+            "coverage": 0.3516797712651894,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 2.3294667178255763,
+            "rmse": 2.9661492424982203,
+            "coverage": 0.6061472480343102,
+            "n": 848
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 2.5276436193539986,
+            "rmse": 2.7933076563042745,
+            "coverage": 1.0,
+            "n": 1399
+          },
+          "matched": {
+            "mae": 2.4442935625634035,
+            "rmse": 2.685475262186072,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "low_reliability_matched": {
+            "mae": 2.0180690217995454,
+            "rmse": 2.2941690815247937,
+            "coverage": 0.3516797712651894,
+            "n": 492
+          },
+          "other_reliability_matched": {
+            "mae": 2.6915842159311136,
+            "rmse": 2.8883062668338204,
+            "coverage": 0.6061472480343102,
+            "n": 848
+          }
+        }
+      }
+    },
+    {
+      "species": "CO2",
+      "heat": "h10",
+      "lead_s": 31.5,
+      "normal_fusion": true,
+      "weight": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "inner_mae": [
+        3.0209038610253356,
+        3.068152984139792,
+        3.1907621740555037,
+        3.409330226540494,
+        3.820827360465113,
+        3.072141041065449,
+        3.1483486897951014,
+        3.267220501833397,
+        3.4365663441817684,
+        3.222354891596826,
+        3.304510953620182,
+        3.4144480371792887,
+        3.4115880191892396,
+        3.4913102372449623,
+        3.6449184540304262
+      ],
+      "models": {
+        "v3_gate": {
+          "full": {
+            "mae": 1.535514027441472,
+            "rmse": 1.9338391497002516,
+            "coverage": 1.0,
+            "n": 1398
+          },
+          "matched": {
+            "mae": 1.4723433494645028,
+            "rmse": 1.8656358632047947,
+            "coverage": 0.957796852646638,
+            "n": 1339
+          },
+          "low_reliability_matched": {
+            "mae": 1.3035054481414854,
+            "rmse": 1.612674443833473,
+            "coverage": 0.21745350500715308,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 1.5219343852154181,
+            "rmse": 1.933658413974573,
+            "coverage": 0.740343347639485,
+            "n": 1035
+          }
+        },
+        "v3_no_reliability": {
+          "full": {
+            "mae": 1.547912633954719,
+            "rmse": 1.9503705361590589,
+            "coverage": 1.0,
+            "n": 1398
+          },
+          "matched": {
+            "mae": 1.4852882724708651,
+            "rmse": 1.8835174206834988,
+            "coverage": 0.957796852646638,
+            "n": 1339
+          },
+          "low_reliability_matched": {
+            "mae": 1.3605227241464823,
+            "rmse": 1.701765754034714,
+            "coverage": 0.21745350500715308,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 1.5219343852154181,
+            "rmse": 1.933658413974573,
+            "coverage": 0.740343347639485,
+            "n": 1035
+          }
+        },
+        "v3_static_inner": {
+          "full": {
+            "mae": 1.547912633954719,
+            "rmse": 1.9503705361590589,
+            "coverage": 1.0,
+            "n": 1398
+          },
+          "matched": {
+            "mae": 1.4852882724708651,
+            "rmse": 1.8835174206834988,
+            "coverage": 0.957796852646638,
+            "n": 1339
+          },
+          "low_reliability_matched": {
+            "mae": 1.3605227241464823,
+            "rmse": 1.701765754034714,
+            "coverage": 0.21745350500715308,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 1.5219343852154181,
+            "rmse": 1.933658413974573,
+            "coverage": 0.740343347639485,
+            "n": 1035
+          }
+        },
+        "v3_static_equal": {
+          "full": {
+            "mae": 1.4829151154992648,
+            "rmse": 2.163800503548086,
+            "coverage": 1.0,
+            "n": 1398
+          },
+          "matched": {
+            "mae": 1.2746415658876395,
+            "rmse": 1.7690410002091046,
+            "coverage": 0.957796852646638,
+            "n": 1339
+          },
+          "low_reliability_matched": {
+            "mae": 1.1329912542044374,
+            "rmse": 1.5069566015508002,
+            "coverage": 0.21745350500715308,
+            "n": 304
+          },
+          "other_reliability_matched": {
+            "mae": 1.3162470680631888,
+            "rmse": 1.838937280382104,
+            "coverage": 0.740343347639485,
+            "n": 1035
+          }
+        }
+      }
+    }
+  ],
+  "weights_grid": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      0.25,
+      0.75
+    ],
+    [
+      0.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.0,
+      0.75,
+      0.25
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.25,
+      0.0,
+      0.75
+    ],
+    [
+      0.25,
+      0.25,
+      0.5
+    ],
+    [
+      0.25,
+      0.5,
+      0.25
+    ],
+    [
+      0.25,
+      0.75,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.5
+    ],
+    [
+      0.5,
+      0.25,
+      0.25
+    ],
+    [
+      0.5,
+      0.5,
+      0.0
+    ],
+    [
+      0.75,
+      0.0,
+      0.25
+    ],
+    [
+      0.75,
+      0.25,
+      0.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ]
+  ]
+}

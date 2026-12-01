@@ -1,0 +1,40 @@
+# Raw competition workbooks (never redistribute)
+*.xlsb
+*.xlsx
+data/Data/
+
+# Private frame-level arrays and generated caches
+*.npz
+*.npy
+*.pkl
+*.pickle
+cache/
+.cache/
+.stage03-deps/
+
+# Python / build / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+
+# Local release bundles and generated figure outputs
+*.zip
+*.zip.sha256
+figures/preview/
+figures/output/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+.DS_Store
+Thumbs.db

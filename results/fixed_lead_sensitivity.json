@@ -1,0 +1,4610 @@
+{
+  "leads_s": [
+    30.0,
+    35.0
+  ],
+  "summary": [
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 5.2087834921893315,
+      "rmse": 7.102324802784932
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 4.994575493550847,
+      "rmse": 6.9337266046680694
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 5.194158387324265,
+      "rmse": 7.25326666862541
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 4.983085513647123,
+      "rmse": 7.081250910456175
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 6.548982409800272,
+      "rmse": 8.630505741632486
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 6.240339441248769,
+      "rmse": 8.406097579548073
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 5.841861577343492,
+      "rmse": 7.9804589038460945
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 5.595078435070836,
+      "rmse": 7.78939234167419
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": -0.014625104865066874,
+      "wins": 6,
+      "losses": 4,
+      "p_exploratory": 0.96484375
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": -0.011489979903723625,
+      "wins": 6,
+      "losses": 4,
+      "p_exploratory": 0.96875
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.7071208324567789,
+      "wins": 2,
+      "losses": 1,
+      "p_exploratory": 0.75
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.6452610061779323,
+      "wins": 2,
+      "losses": 1,
+      "p_exploratory": 0.75
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.6330780851541601,
+      "wins": 4,
+      "losses": 6,
+      "p_exploratory": 0.12890625
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.6005029415199898,
+      "wins": 4,
+      "losses": 6,
+      "p_exploratory": 0.134765625
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 5.047296686532951,
+      "rmse": 6.811256815700481
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 4.8457135962241225,
+      "rmse": 6.664072459286242
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 5.1287882950854495,
+      "rmse": 6.995696533008253
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 4.922623275866262,
+      "rmse": 6.843925735197292
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 5.383456442828276,
+      "rmse": 7.264519197474068
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 5.154571753705836,
+      "rmse": 7.106380109357928
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 5.484854407041662,
+      "rmse": 7.4003046447573775
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 5.251502608011988,
+      "rmse": 7.23910260951776
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.08149160855249891,
+      "wins": 5,
+      "losses": 4,
+      "p_exploratory": 0.7265625
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.07690967964213963,
+      "wins": 5,
+      "losses": 4,
+      "p_exploratory": 0.734375
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": 0.10139796421338579,
+      "wins": 1,
+      "losses": 1,
+      "p_exploratory": 1.0
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": 0.09693085430615106,
+      "wins": 1,
+      "losses": 1,
+      "p_exploratory": 1.0
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.43755772050871083,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.2578125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.4057890117878652,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.26953125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 6.6621647430967625,
+      "rmse": 9.721936686545005
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 6.3343325694913615,
+      "rmse": 9.360613913104526
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 5.782489217473604,
+      "rmse": 9.571397889179815
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 5.527245653674869,
+      "rmse": 9.217177487786119
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 17.038716112548226,
+      "rmse": 20.924384639058253
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 16.012248629135154,
+      "rmse": 20.103554811259375
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 9.054926110059965,
+      "rmse": 13.201847235644559
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 8.687260878600473,
+      "rmse": 12.74199993108206
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.879675525623159,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.8070869158164928,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -7.983790002488261,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -7.324987750534682,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 2.392761366963202,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 2.352928309109111,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 2.0337844619190824,
+      "rmse": 2.7548626480889435
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 1.9726401606399766,
+      "rmse": 2.7009640973086753
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 2.0532801054425347,
+      "rmse": 2.7663061594533933
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 1.992033478091019,
+      "rmse": 2.71270768944841
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 2.6436638212504784,
+      "rmse": 3.279147255911547
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 2.7625973284496466,
+      "rmse": 3.4050776143249974
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12399,
+      "mae": 2.1664275304076717,
+      "rmse": 2.8734615015508513
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12989,
+      "mae": 2.258830151615706,
+      "rmse": 2.99044375157469
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.01949564352345261,
+      "wins": 5,
+      "losses": 5,
+      "p_exploratory": 0.734375
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.019393317451041912,
+      "wins": 5,
+      "losses": 5,
+      "p_exploratory": 0.73828125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.4772362908428063,
+      "wins": 7,
+      "losses": 3,
+      "p_exploratory": 0.03125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.5037671768339409,
+      "wins": 8,
+      "losses": 2,
+      "p_exploratory": 0.021484375
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.13264306848858906,
+      "wins": 3,
+      "losses": 7,
+      "p_exploratory": 0.435546875
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.28618999097572895,
+      "wins": 2,
+      "losses": 8,
+      "p_exploratory": 0.14453125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 1.9290402950016845,
+      "rmse": 2.6155708140683083
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 1.870045798618047,
+      "rmse": 2.5667633306934445
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 1.9752572419620948,
+      "rmse": 2.6518330214239496
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 1.914122823189199,
+      "rmse": 2.60194539128464
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 2.1771597503651976,
+      "rmse": 2.8113756179978293
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 2.2733954578196216,
+      "rmse": 2.914627620145847
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 11743,
+      "mae": 1.967442519507547,
+      "rmse": 2.6830283060985862
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 12274,
+      "mae": 2.0341162783232845,
+      "rmse": 2.772026649187916
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.04621694696041049,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.4453125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.044077024571152146,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.453125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": -0.20971723085765095,
+      "wins": 6,
+      "losses": 3,
+      "p_exploratory": 0.0625
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": -0.2392791794963369,
+      "wins": 7,
+      "losses": 2,
+      "p_exploratory": 0.04296875
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.03840222450586247,
+      "wins": 3,
+      "losses": 6,
+      "p_exploratory": 0.8203125
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.1640704797052374,
+      "wins": 2,
+      "losses": 7,
+      "p_exploratory": 0.2890625
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 2.9764819641756666,
+      "rmse": 4.0084891542746615
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 2.895989418837344,
+      "rmse": 3.9087709968457536
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 2.7554858767664983,
+      "rmse": 3.7965644017183813
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 2.693229372207394,
+      "rmse": 3.7095683729223343
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 6.842200459218001,
+      "rmse": 7.489091997135004
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 7.165414164119874,
+      "rmse": 7.8191275619373535
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 656,
+      "mae": 3.957292628508795,
+      "rmse": 4.587360260621241
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 715,
+      "mae": 4.281255011247497,
+      "rmse": 4.956197673055654
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.22099608740916832,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.20276004662995017,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -2.8849078307092055,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -2.8841591528723773,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 0.9808106643331285,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 1.385265592410153,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 5.300216517563004,
+      "rmse": 7.161473390699665
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 5.075618080677168,
+      "rmse": 6.986955672505077
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 5.120507231909098,
+      "rmse": 7.133172769477336
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 4.908092531236056,
+      "rmse": 6.959827096515681
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 6.589713757975001,
+      "rmse": 8.647926445322154
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 6.289725246334511,
+      "rmse": 8.423270891567094
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 5.890826265119773,
+      "rmse": 8.017877682516048
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 5.653992244110167,
+      "rmse": 7.828354568374218
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": -0.17970928565390576,
+      "wins": 7,
+      "losses": 3,
+      "p_exploratory": 0.59375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": -0.16752554944111156,
+      "wins": 7,
+      "losses": 3,
+      "p_exploratory": 0.59765625
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.6988874928552281,
+      "wins": 2,
+      "losses": 2,
+      "p_exploratory": 0.875
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.6357330022243446,
+      "wins": 2,
+      "losses": 2,
+      "p_exploratory": 0.875
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.5906097475567693,
+      "wins": 4,
+      "losses": 6,
+      "p_exploratory": 0.115234375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.5783741634329993,
+      "wins": 4,
+      "losses": 6,
+      "p_exploratory": 0.11328125
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 5.085156336447288,
+      "rmse": 6.808568330314857
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 4.882554829206157,
+      "rmse": 6.660593690538739
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 5.037705425158665,
+      "rmse": 6.833235505130244
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 4.835901915657273,
+      "rmse": 6.684001110652457
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 5.41376426930871,
+      "rmse": 7.268299812680961
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 5.184990655597245,
+      "rmse": 7.109026292243185
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 5.544233054190853,
+      "rmse": 7.436812046073328
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 5.309725258192662,
+      "rmse": 7.2737445167818855
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": -0.047450911288624255,
+      "wins": 6,
+      "losses": 3,
+      "p_exploratory": 0.83984375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": -0.046652913548883665,
+      "wins": 6,
+      "losses": 3,
+      "p_exploratory": 0.83203125
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": 0.1304687848821433,
+      "wins": 1,
+      "losses": 2,
+      "p_exploratory": 0.5
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": 0.12473460259541734,
+      "wins": 1,
+      "losses": 2,
+      "p_exploratory": 0.5
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.45907671774356384,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.21875
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.42717042898650553,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.2265625
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 7.235758147604443,
+      "rmse": 10.337618934162938
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 6.813187343916264,
+      "rmse": 9.92421351020212
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 5.865723492663004,
+      "rmse": 9.83260814860117
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 5.557808071445101,
+      "rmse": 9.442260969284694
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 17.173259155971632,
+      "rmse": 21.064566139092896
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 16.23233656296991,
+      "rmse": 20.25147228548229
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 9.01016516348006,
+      "rmse": 13.247468410500527
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 8.752395117367707,
+      "rmse": 12.819845032705194
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -1.3700346549414393,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -1.2553792724711625,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -8.163093992491572,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -7.479941445602202,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 1.7744070158756173,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 1.939207773451443,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 2.0941645598371066,
+      "rmse": 2.8236270174907214
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 2.0531591147987305,
+      "rmse": 2.782083176182162
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 2.112419322694722,
+      "rmse": 2.813367762548831
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 2.0710896119500606,
+      "rmse": 2.7736971781572457
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 2.6467590578093487,
+      "rmse": 3.2875887296795154
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 2.7698707265543536,
+      "rmse": 3.4227981992566194
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12299,
+      "mae": 2.087343637465055,
+      "rmse": 2.8104975009843707
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 10,
+      "n_rows": 12889,
+      "mae": 2.191059006540888,
+      "rmse": 2.9530293950662907
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.01825476285761558,
+      "wins": 5,
+      "losses": 5,
+      "p_exploratory": 0.791015625
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.01793049715133017,
+      "wins": 5,
+      "losses": 5,
+      "p_exploratory": 0.78125
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.559415420344294,
+      "wins": 7,
+      "losses": 3,
+      "p_exploratory": 0.03515625
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 10,
+      "delta": -0.5788117200134653,
+      "wins": 8,
+      "losses": 2,
+      "p_exploratory": 0.021484375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": -0.006820922372051075,
+      "wins": 6,
+      "losses": 4,
+      "p_exploratory": 0.958984375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "all",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 10,
+      "delta": 0.13789989174215764,
+      "wins": 4,
+      "losses": 6,
+      "p_exploratory": 0.310546875
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 1.9766470930619622,
+      "rmse": 2.671610638643399
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 1.9222604875705653,
+      "rmse": 2.6252983624469572
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 2.015587368795736,
+      "rmse": 2.693990347971788
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 1.9592790848870096,
+      "rmse": 2.6468211657853176
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 2.192322700871929,
+      "rmse": 2.8341633076105968
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 2.2881106994645077,
+      "rmse": 2.940849952279455
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 11653,
+      "mae": 1.970203638631853,
+      "rmse": 2.690872167717601
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 9,
+      "n_rows": 12184,
+      "mae": 2.040581817291426,
+      "rmse": 2.7938547134915845
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.038940275733773615,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.59375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.03701859731644465,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.59765625
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": -0.22211906224007627,
+      "wins": 6,
+      "losses": 3,
+      "p_exploratory": 0.0703125
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 9,
+      "delta": -0.2475288821730816,
+      "wins": 7,
+      "losses": 2,
+      "p_exploratory": 0.04296875
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": -0.006443454430109592,
+      "wins": 5,
+      "losses": 4,
+      "p_exploratory": 0.96484375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "regular",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 9,
+      "delta": 0.1183213297208609,
+      "wins": 4,
+      "losses": 5,
+      "p_exploratory": 0.43359375
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 3.151821760813402,
+      "rmse": 4.1917744271166315
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 3.231246759852218,
+      "rmse": 4.193146499799002
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 2.9839069077855953,
+      "rmse": 3.8877644937422167
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 3.077384355517518,
+      "rmse": 3.915581289504597
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 6.736686270246131,
+      "rmse": 7.368417528299788
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "phase",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 7.105710970362964,
+      "rmse": 7.760332422051096
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 646,
+      "mae": 3.1416036269638776,
+      "rmse": 3.887125500385298
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate",
+      "n_heats": 1,
+      "n_rows": 705,
+      "mae": 3.5453537097860464,
+      "rmse": 4.385601529238649
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.16791485302780673,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "hgb_process_spectra_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.1538624043347001,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -3.5950826432822534,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_phase",
+      "n_heats": 1,
+      "delta": -3.560357260576918,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "matched",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": -0.010218133849524413,
+      "wins": 1,
+      "losses": 0,
+      "p_exploratory": null
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "cohort": "h05",
+      "domain": "full",
+      "model": "v3_gate_minus_hgb_process",
+      "n_heats": 1,
+      "delta": 0.31410694993382826,
+      "wins": 0,
+      "losses": 1,
+      "p_exploratory": null
+    }
+  ],
+  "folds": [
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h01",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 8.576345495241751,
+            "rmse": 10.945303375557861,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 8.232789723328962,
+            "rmse": 10.71554591068142,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 8.44609204735494,
+            "rmse": 10.85262530466325,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 8.107952028384586,
+            "rmse": 10.624816742319583,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 8.134721871940684,
+            "rmse": 10.196300503578586,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 7.799113281070706,
+            "rmse": 9.98210253882277,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 8.134721109925557,
+            "rmse": 10.19630000185569,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 7.799112550739083,
+            "rmse": 9.982102047642364,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h02",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.1673504281652916,
+            "rmse": 6.39878935787521,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 4.942557355067012,
+            "rmse": 6.246699117528279,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 7.23099787765073,
+            "rmse": 8.913560467895673,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 6.908878505975599,
+            "rmse": 8.701277188028262,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 6.681963569821175,
+            "rmse": 8.362889706795142,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 6.36976864526526,
+            "rmse": 8.163334831700366,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 6.681963569821175,
+            "rmse": 8.362889706795142,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 6.36976864526526,
+            "rmse": 8.163334831700366,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h03",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.419982943526991,
+            "rmse": 7.469759972234571,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 5.197300053550457,
+            "rmse": 7.305425332650446,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.349290645369545,
+            "rmse": 7.508077720117728,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 5.129690420279406,
+            "rmse": 7.342896541244699,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 6.534980766231833,
+            "rmse": 8.201917949186486,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 6.254881826684399,
+            "rmse": 8.021211173180411,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 7.5463631580303465,
+            "rmse": 9.710576626255513,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 7.222161069099239,
+            "rmse": 9.496591275806532,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h04",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.155991199599989,
+            "rmse": 6.697514690293086,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 4.9480245160352805,
+            "rmse": 6.551109049269268,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 4.854691956175713,
+            "rmse": 6.7066343896922875,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 4.6597963427301465,
+            "rmse": 6.560028082894931,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 5.791984822929901,
+            "rmse": 8.074751422390317,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 5.544907363701448,
+            "rmse": 7.897753336331538,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 5.791984822929901,
+            "rmse": 8.074751422390317,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 5.544907363701448,
+            "rmse": 7.897753336331538,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h05",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 6.6621647430967625,
+            "rmse": 9.721936686545005,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 6.3343325694913615,
+            "rmse": 9.360613913104526,
+            "coverage": 1.0,
+            "n": 715
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.782489217473604,
+            "rmse": 9.571397889179815,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 5.527245653674869,
+            "rmse": 9.217177487786119,
+            "coverage": 1.0,
+            "n": 715
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 17.038716112548226,
+            "rmse": 20.924384639058253,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 16.012248629135154,
+            "rmse": 20.103554811259375,
+            "coverage": 1.0,
+            "n": 715
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 9.054926110059965,
+            "rmse": 13.201847235644559,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 8.687260878600473,
+            "rmse": 12.74199993108206,
+            "coverage": 1.0,
+            "n": 715
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h06",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.6197712636200605,
+            "rmse": 3.1386558201514694,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 2.518526252858576,
+            "rmse": 3.06705421899205,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.738819992537842,
+            "rmse": 3.4633240161300884,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 2.6321004104543393,
+            "rmse": 3.3840368947104746,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 4.001951062157052,
+            "rmse": 4.820553355916662,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 3.8250942507574464,
+            "rmse": 4.710278711658805,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 4.001951062157052,
+            "rmse": 4.820553355916662,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 3.8250942507574464,
+            "rmse": 4.710278711658805,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h07",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.1003328483845465,
+            "rmse": 8.908224224671415,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 4.91622030561287,
+            "rmse": 8.731116958403287,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.597868660579935,
+            "rmse": 10.033827965491351,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 5.394120925219944,
+            "rmse": 9.834236509001451,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 5.658302948827971,
+            "rmse": 9.60917325264068,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 5.4351792873023195,
+            "rmse": 9.41765260999993,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 5.559502996965056,
+            "rmse": 9.32258410284433,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 5.340278463974462,
+            "rmse": 9.136775499992698,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h08",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.381127106858752,
+            "rmse": 4.899680638304359,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 3.244218014113308,
+            "rmse": 4.788926787050979,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 3.814630469260399,
+            "rmse": 4.972593487827569,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 3.6582417890193746,
+            "rmse": 4.860173896551779,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 3.3082919521253973,
+            "rmse": 5.260719563896339,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 3.1649067431902083,
+            "rmse": 5.141333934423401,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.3082919521253973,
+            "rmse": 5.260719563896339,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 3.1649067431902083,
+            "rmse": 5.141333934423401,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h09",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.4738878314552095,
+            "rmse": 4.5449845548569385,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 3.33911436543951,
+            "rmse": 4.448540632112684,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 3.1710390334437633,
+            "rmse": 3.955961602343286,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 3.0490376039417697,
+            "rmse": 3.8721353424058784,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 3.0446108340736857,
+            "rmse": 4.367837898466037,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 2.9250525501492057,
+            "rmse": 4.275270554016783,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.0446108340736857,
+            "rmse": 4.367837898466037,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 2.9250525501492057,
+            "rmse": 4.275270554016783,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO",
+      "heat": "h10",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 6.5308810619439654,
+            "rmse": 8.29839870735941,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 6.2726717800111285,
+            "rmse": 8.122234126887756,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 4.95566397339618,
+            "rmse": 6.554663842913054,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 4.7637914567911945,
+            "rmse": 6.415730419618566,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 5.294300157346784,
+            "rmse": 6.486529124396362,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 5.072241835231538,
+            "rmse": 6.348483294087346,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 5.294300157346784,
+            "rmse": 6.486529124396362,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 5.072241835231538,
+            "rmse": 6.348483294087346,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h01",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.0166167751811357,
+            "rmse": 3.756104376598732,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 2.921812105545504,
+            "rmse": 3.681334851309891,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 3.0449475864535924,
+            "rmse": 3.797596193708241,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 2.94896496201523,
+            "rmse": 3.7219096747778804,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.788226059261879,
+            "rmse": 3.413734409604455,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 2.8745404020292393,
+            "rmse": 3.4876191642557117,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.0710784289392383,
+            "rmse": 3.7927512147048743,
+            "coverage": 0.9584214235377027,
+            "n": 1360
+          },
+          "full": {
+            "mae": 2.997775686253857,
+            "rmse": 3.7311985243527177,
+            "coverage": 1.0,
+            "n": 1419
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h02",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.6593996632361487,
+            "rmse": 3.0669940701515728,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 2.559546126937915,
+            "rmse": 2.997113101034889,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.869907883052324,
+            "rmse": 3.2950348063810475,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 2.760126301215198,
+            "rmse": 3.219482192099684,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.3305992648796376,
+            "rmse": 3.0754096803146096,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 2.409967727099525,
+            "rmse": 3.127910823609586,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.7650748396366527,
+            "rmse": 2.286277902603274,
+            "coverage": 0.9528377298161471,
+            "n": 1192
+          },
+          "full": {
+            "mae": 1.7562394167884654,
+            "rmse": 2.2741462637056595,
+            "coverage": 1.0,
+            "n": 1251
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h03",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.6943788320689332,
+            "rmse": 2.2429173497325934,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 1.6402393213163888,
+            "rmse": 2.195916753896342,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.0420817963671793,
+            "rmse": 2.569000984049669,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 1.9727800720938686,
+            "rmse": 2.514501006193365,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.556410021887889,
+            "rmse": 2.8502407181425036,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 2.641074233364468,
+            "rmse": 2.9456978509975755,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.161929161094064,
+            "rmse": 2.887571125542852,
+            "coverage": 0.9563932002956393,
+            "n": 1294
+          },
+          "full": {
+            "mae": 2.1492037099377708,
+            "rmse": 2.862909213105085,
+            "coverage": 1.0,
+            "n": 1353
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h04",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.704277978716046,
+            "rmse": 2.1466540918876746,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 1.6579643864988372,
+            "rmse": 2.107066681199864,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.8169471433788822,
+            "rmse": 2.3099573306581576,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 1.7657456976946828,
+            "rmse": 2.2662604239996202,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.183402211784539,
+            "rmse": 2.8020770693346115,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 2.2622868860818244,
+            "rmse": 2.873141942403059,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.0672901546551867,
+            "rmse": 2.54222395558609,
+            "coverage": 0.9566176470588236,
+            "n": 1301
+          },
+          "full": {
+            "mae": 2.1066937617353485,
+            "rmse": 2.5685791960630686,
+            "coverage": 1.0,
+            "n": 1360
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h05",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.9764819641756666,
+            "rmse": 4.0084891542746615,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 2.895989418837344,
+            "rmse": 3.9087709968457536,
+            "coverage": 1.0,
+            "n": 715
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.7554858767664983,
+            "rmse": 3.7965644017183813,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 2.693229372207394,
+            "rmse": 3.7095683729223343,
+            "coverage": 1.0,
+            "n": 715
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 6.842200459218001,
+            "rmse": 7.489091997135004,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 7.165414164119874,
+            "rmse": 7.8191275619373535,
+            "coverage": 1.0,
+            "n": 715
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.957292628508795,
+            "rmse": 4.587360260621241,
+            "coverage": 0.9174825174825175,
+            "n": 656
+          },
+          "full": {
+            "mae": 4.281255011247497,
+            "rmse": 4.956197673055654,
+            "coverage": 1.0,
+            "n": 715
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h06",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.9508406499269908,
+            "rmse": 2.1805630965988416,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 1.8947994719657293,
+            "rmse": 2.1640888679619863,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.878439613461168,
+            "rmse": 2.2103504519272925,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 1.8257278674184436,
+            "rmse": 2.1927288147906387,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.3469289458542133,
+            "rmse": 2.6001439436361555,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 2.448914946001905,
+            "rmse": 2.7240972867678366,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.066960720921449,
+            "rmse": 2.768265282028133,
+            "coverage": 0.9540140296180826,
+            "n": 1224
+          },
+          "full": {
+            "mae": 2.289743069166844,
+            "rmse": 3.1086081067519817,
+            "coverage": 1.0,
+            "n": 1283
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h07",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.0509519685050397,
+            "rmse": 4.119003567172796,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 1.9885071568160415,
+            "rmse": 4.039646119796151,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.9359616894246983,
+            "rmse": 4.028783695267499,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 1.8780549556392048,
+            "rmse": 3.9512857125927776,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.3852236124614663,
+            "rmse": 4.434847267432261,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 2.4731252088777405,
+            "rmse": 4.4430314318899775,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.855418889737655,
+            "rmse": 3.801473336742808,
+            "coverage": 0.9605351170568562,
+            "n": 1436
+          },
+          "full": {
+            "mae": 1.9506879015182126,
+            "rmse": 3.823905945168054,
+            "coverage": 1.0,
+            "n": 1495
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h08",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.105269512307583,
+            "rmse": 1.556781789408312,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 1.0830203775425071,
+            "rmse": 1.5289315177125187,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.105189314640502,
+            "rmse": 1.4836497657720715,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 1.082943783578669,
+            "rmse": 1.4578306348950398,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 1.361863933184684,
+            "rmse": 1.7410618574903851,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 1.5176375435176912,
+            "rmse": 1.9887874157265542,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.0146299238931014,
+            "rmse": 1.4393085171283087,
+            "coverage": 0.955064737242955,
+            "n": 1254
+          },
+          "full": {
+            "mae": 1.1722474304336612,
+            "rmse": 1.7345370710393087,
+            "coverage": 1.0,
+            "n": 1313
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h09",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.7193825146390032,
+            "rmse": 2.0207045898643345,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 1.6725237850681882,
+            "rmse": 1.9874477318533894,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.8557429734399111,
+            "rmse": 2.2254309356887556,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 1.803133516871774,
+            "rmse": 2.186911864125267,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.1857924074584227,
+            "rmse": 2.6330049291256796,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 2.254527793899464,
+            "rmse": 2.7018184533143055,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.2364638371156125,
+            "rmse": 2.769284816358935,
+            "coverage": 0.9578270192994996,
+            "n": 1340
+          },
+          "full": {
+            "mae": 2.3540951274813606,
+            "rmse": 2.9190433418553687,
+            "coverage": 1.0,
+            "n": 1399
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 30.0,
+      "species": "CO2",
+      "heat": "h10",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.4602447604342788,
+            "rmse": 2.450414395199921,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 1.4119994558713138,
+            "rmse": 2.399324351475969,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.228097177440596,
+            "rmse": 1.9466930293628144,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 1.1896282521757233,
+            "rmse": 1.9065981980874918,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 1.4559912965140493,
+            "rmse": 1.751860686899805,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 1.5784843795047363,
+            "rmse": 1.9395442123480173,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.4681367195749617,
+            "rmse": 1.8600986041920007,
+            "coverage": 0.9578872234118487,
+            "n": 1342
+          },
+          "full": {
+            "mae": 1.5303604015940413,
+            "rmse": 1.925312180650004,
+            "coverage": 1.0,
+            "n": 1401
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h01",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 8.603069836864204,
+            "rmse": 10.878905178242428,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 8.25778337043892,
+            "rmse": 10.648963693170717,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 8.428190925942758,
+            "rmse": 10.696009327392446,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 8.090227281195517,
+            "rmse": 10.469942565035817,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 8.207419039885508,
+            "rmse": 10.216683360865964,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 7.868783324233809,
+            "rmse": 10.000558235300991,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 8.207418240855922,
+            "rmse": 10.216682802410428,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 7.868782558662522,
+            "rmse": 10.000557688666456,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h02",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.046716544037488,
+            "rmse": 6.264365197292165,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 4.826560673365641,
+            "rmse": 6.114325743515836,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 7.095461164392322,
+            "rmse": 8.701870454352509,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 6.777903252946153,
+            "rmse": 8.492991280168779,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 6.715569134022329,
+            "rmse": 8.343851342905815,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 6.401484864153418,
+            "rmse": 8.143164546751954,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 6.715569134022329,
+            "rmse": 8.343851342905815,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 6.401484864153418,
+            "rmse": 8.143164546751954,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h03",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.550479182753228,
+            "rmse": 7.54898760858795,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 5.322296679523657,
+            "rmse": 7.381830205407415,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.211312545150049,
+            "rmse": 7.358312162363612,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 4.998030139923894,
+            "rmse": 7.195403706078817,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 6.534694100276274,
+            "rmse": 8.188806930290964,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 6.257019526995337,
+            "rmse": 8.007201300015213,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 7.562443876850425,
+            "rmse": 9.719528395621694,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 7.239618717703608,
+            "rmse": 9.503876376816846,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h04",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.318632766820605,
+            "rmse": 6.786585775412927,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 5.103133358496817,
+            "rmse": 6.637294754945169,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 4.962269374922714,
+            "rmse": 6.979676057618938,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 4.76234436668928,
+            "rmse": 6.826100120855885,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 5.7841626372073405,
+            "rmse": 8.06457039211059,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 5.5399778817609375,
+            "rmse": 7.88663802370989,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 5.7841626372073405,
+            "rmse": 8.06457039211059,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 5.5399778817609375,
+            "rmse": 7.88663802370989,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h05",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 7.235758147604443,
+            "rmse": 10.337618934162938,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 6.813187343916264,
+            "rmse": 9.92421351020212,
+            "coverage": 1.0,
+            "n": 705
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.865723492663004,
+            "rmse": 9.83260814860117,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 5.557808071445101,
+            "rmse": 9.442260969284694,
+            "coverage": 1.0,
+            "n": 705
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 17.173259155971632,
+            "rmse": 21.064566139092896,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 16.23233656296991,
+            "rmse": 20.25147228548229,
+            "coverage": 1.0,
+            "n": 705
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 9.01016516348006,
+            "rmse": 13.247468410500527,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 8.752395117367707,
+            "rmse": 12.819845032705194,
+            "coverage": 1.0,
+            "n": 705
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h06",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.682092308443368,
+            "rmse": 3.199838974216794,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 2.5825515047556764,
+            "rmse": 3.1273922261951386,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.7231770379085924,
+            "rmse": 3.4515393016395377,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 2.6217320715826857,
+            "rmse": 3.3730022017396695,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 4.150470930992738,
+            "rmse": 4.986842959877175,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 3.968315330089881,
+            "rmse": 4.872121878739,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 4.150470930992738,
+            "rmse": 4.986842959877175,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 3.968315330089881,
+            "rmse": 4.872121878739,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h07",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 5.110900431847185,
+            "rmse": 8.846393616719542,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 4.928930853297646,
+            "rmse": 8.669527693534457,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.0797111285754815,
+            "rmse": 9.084285082670661,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 4.898980720997679,
+            "rmse": 8.902628410967631,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 5.630209782206838,
+            "rmse": 9.555443609035969,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 5.40734308251413,
+            "rmse": 9.363701665471947,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 5.5444341542423485,
+            "rmse": 9.307912343807596,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 5.324975375121967,
+            "rmse": 9.12113762713822,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h08",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.3754600528711434,
+            "rmse": 4.886834318156317,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 3.2375484821236267,
+            "rmse": 4.7755940405442665,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 3.755492819748992,
+            "rmse": 4.812655997970898,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 3.600373318651673,
+            "rmse": 4.703125048654467,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 3.334183661309094,
+            "rmse": 5.328950594597552,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 3.193139920966331,
+            "rmse": 5.2073326602174,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.334183661309094,
+            "rmse": 5.328950594597552,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 3.193139920966331,
+            "rmse": 5.2073326602174,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h09",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.4680450424815312,
+            "rmse": 4.620395545147837,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 3.334344691943814,
+            "rmse": 4.521799679222676,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 3.0262401450067786,
+            "rmse": 3.7021312555030654,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 2.9113061652041305,
+            "rmse": 3.623397746269302,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 3.1281726817206845,
+            "rmse": 4.382435944149287,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 3.0100717542753848,
+            "rmse": 4.2894518933139,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.3604183960798983,
+            "rmse": 4.6158564030337805,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 3.2324524598893203,
+            "rmse": 4.517805422328841,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO",
+      "heat": "h10",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 6.611010861906845,
+            "rmse": 8.244808759057758,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 6.349843848909612,
+            "rmse": 8.06861517831297,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 5.057493684780291,
+            "rmse": 6.712639906660531,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 4.862219923724444,
+            "rmse": 6.5694189161017515,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 5.238996456157576,
+            "rmse": 6.3471131802953185,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 5.018780215385975,
+            "rmse": 6.2110664266683715,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 5.238996456157576,
+            "rmse": 6.3471131802953185,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 5.018780215385975,
+            "rmse": 6.2110664266683715,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h01",
+      "selected": [
+        "boost",
+        15
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.2334766597325992,
+            "rmse": 3.938399122836971,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 3.1325831259629977,
+            "rmse": 3.860222377786565,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 3.157552304801968,
+            "rmse": 3.8793121740061056,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 3.059838002360192,
+            "rmse": 3.802464277414943,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.803019568776068,
+            "rmse": 3.4374323676029483,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 2.8979856870589957,
+            "rmse": 3.522969713310703,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.146100066107357,
+            "rmse": 3.886955058922829,
+            "coverage": 0.9581263307310149,
+            "n": 1350
+          },
+          "full": {
+            "mae": 3.0847669572760212,
+            "rmse": 3.8315402574212274,
+            "coverage": 1.0,
+            "n": 1409
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h02",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.6226166802528863,
+            "rmse": 3.0340670594471733,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 2.5247919224663367,
+            "rmse": 2.9647023561528023,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.9184651014417486,
+            "rmse": 3.345427184873432,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 2.8065750279016592,
+            "rmse": 3.2682328485127545,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.344287799058939,
+            "rmse": 3.1011655697784852,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 2.4288721092458148,
+            "rmse": 3.1596607344569314,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.7290455854324518,
+            "rmse": 2.2657191495350397,
+            "coverage": 0.9524576954069299,
+            "n": 1182
+          },
+          "full": {
+            "mae": 1.7253026901883626,
+            "rmse": 2.2644390189544454,
+            "coverage": 1.0,
+            "n": 1241
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h03",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.6923297491249425,
+            "rmse": 2.2616613941499155,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 1.6386881478223045,
+            "rmse": 2.214198043408764,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.1051173984362306,
+            "rmse": 2.643367150489028,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 2.033341417901004,
+            "rmse": 2.587025057373981,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.5894423425329696,
+            "rmse": 2.89017548114493,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 2.671290818789443,
+            "rmse": 2.9845595976430994,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.1424688516552015,
+            "rmse": 2.882350427306922,
+            "coverage": 0.9560685033507074,
+            "n": 1284
+          },
+          "full": {
+            "mae": 2.1341309784662386,
+            "rmse": 2.8669520912859445,
+            "coverage": 1.0,
+            "n": 1343
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h04",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.7268432459463743,
+            "rmse": 2.1839043341386293,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 1.6951801160449034,
+            "rmse": 2.1564077459177717,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.7414331765520694,
+            "rmse": 2.257261834307241,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 1.7091324126463496,
+            "rmse": 2.227475894484415,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.2146138623762837,
+            "rmse": 2.82859296695477,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 2.2773862144184003,
+            "rmse": 2.8904892530981363,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.085707512030601,
+            "rmse": 2.526477419829418,
+            "coverage": 0.9562962962962963,
+            "n": 1291
+          },
+          "full": {
+            "mae": 2.110276210540075,
+            "rmse": 2.5439540609358073,
+            "coverage": 1.0,
+            "n": 1350
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h05",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 3.151821760813402,
+            "rmse": 4.1917744271166315,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 3.231246759852218,
+            "rmse": 4.193146499799002,
+            "coverage": 1.0,
+            "n": 705
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 2.9839069077855953,
+            "rmse": 3.8877644937422167,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 3.077384355517518,
+            "rmse": 3.915581289504597,
+            "coverage": 1.0,
+            "n": 705
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 6.736686270246131,
+            "rmse": 7.368417528299788,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 7.105710970362964,
+            "rmse": 7.760332422051096,
+            "coverage": 1.0,
+            "n": 705
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 3.1416036269638776,
+            "rmse": 3.887125500385298,
+            "coverage": 0.9163120567375886,
+            "n": 646
+          },
+          "full": {
+            "mae": 3.5453537097860464,
+            "rmse": 4.385601529238649,
+            "coverage": 1.0,
+            "n": 705
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h06",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.986133150333438,
+            "rmse": 2.229633957536055,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 1.939188752649778,
+            "rmse": 2.2229066341304806,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.9503206757896938,
+            "rmse": 2.289995164372007,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 1.9050360864313134,
+            "rmse": 2.2806753774178365,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.347734640484644,
+            "rmse": 2.597966598800959,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 2.4539738911452824,
+            "rmse": 2.7318332608130818,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.9916148255297874,
+            "rmse": 2.6731100595393955,
+            "coverage": 0.9536527886881383,
+            "n": 1214
+          },
+          "full": {
+            "mae": 2.2268939140527575,
+            "rmse": 3.0535666963179846,
+            "coverage": 1.0,
+            "n": 1273
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h07",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 2.1038999554855176,
+            "rmse": 4.247743597942769,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 2.0485121995611464,
+            "rmse": 4.166721554131362,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.981339138930775,
+            "rmse": 4.110847462705777,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 1.9308208026540332,
+            "rmse": 4.032712713802077,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.401516460681987,
+            "rmse": 4.485188124522799,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 2.4966652942356786,
+            "rmse": 4.499406474997726,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.8614181406696721,
+            "rmse": 3.877542643165733,
+            "coverage": 0.9602693602693603,
+            "n": 1426
+          },
+          "full": {
+            "mae": 1.9669093411370764,
+            "rmse": 3.912082178697634,
+            "coverage": 1.0,
+            "n": 1485
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h08",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.0658367242036235,
+            "rmse": 1.5431110841535844,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 1.0505793485520312,
+            "rmse": 1.5173723412664522,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.0777271878294212,
+            "rmse": 1.4342332641689939,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 1.0619314105247801,
+            "rmse": 1.4117118582912278,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 1.342039176919512,
+            "rmse": 1.7302670947942398,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 1.5040944226823798,
+            "rmse": 1.9956484558920562,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.0490397053046117,
+            "rmse": 1.4525554843704458,
+            "coverage": 0.9547198772064467,
+            "n": 1244
+          },
+          "full": {
+            "mae": 1.2145833489720963,
+            "rmse": 1.7984204727386532,
+            "coverage": 1.0,
+            "n": 1303
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h09",
+      "selected": [
+        "boost",
+        7
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.7539158808926154,
+            "rmse": 2.054362727272072,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 1.7185625284762496,
+            "rmse": 2.0264075990489827,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.8403347250109003,
+            "rmse": 2.1610723821373607,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 1.801310593758696,
+            "rmse": 2.1300347964647495,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 2.214588949277215,
+            "rmse": 2.6573713261970937,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 2.269613586221762,
+            "rmse": 2.7182387278606086,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 2.246176814304848,
+            "rmse": 2.78435614352194,
+            "coverage": 0.9575233981281498,
+            "n": 1330
+          },
+          "full": {
+            "mae": 2.3577423212646313,
+            "rmse": 2.9297091429789432,
+            "coverage": 1.0,
+            "n": 1389
+          }
+        }
+      }
+    },
+    {
+      "lead_s": 35.0,
+      "species": "CO2",
+      "heat": "h10",
+      "selected": [
+        "boost",
+        15
+      ],
+      "models": {
+        "hgb_process": {
+          "matched": {
+            "mae": 1.6047717915856639,
+            "rmse": 2.5516124703134193,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 1.5522582465993398,
+            "rmse": 2.498746610179438,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        },
+        "hgb_process_spectra": {
+          "matched": {
+            "mae": 1.3679966103688161,
+            "rmse": 2.1243965146861483,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 1.3255260098050612,
+            "rmse": 2.081057668305878,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        },
+        "phase": {
+          "matched": {
+            "mae": 1.4736615077397426,
+            "rmse": 1.7793102386991415,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 1.5931142713828133,
+            "rmse": 1.9648433524427489,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        },
+        "v3_gate": {
+          "matched": {
+            "mae": 1.4802612466521439,
+            "rmse": 1.8687831232666836,
+            "coverage": 0.9575844716031632,
+            "n": 1332
+          },
+          "full": {
+            "mae": 1.5446305937255764,
+            "rmse": 1.94402850209362,
+            "coverage": 1.0,
+            "n": 1391
+          }
+        }
+      }
+    }
+  ]
+}
