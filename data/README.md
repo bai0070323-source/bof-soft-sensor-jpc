@@ -1,6 +1,6 @@
 # Official Data Access
 
-The reproducibility workflow uses ten `.xlsb` workbooks from a publicly available industrial basic oxygen furnace (BOF) dataset. The [original publisher's website](http://www.apmcm.org/) provides the source materials under its own terms. The Git source tree does not store these workbooks, and the software repository's MIT license does not apply to them.
+The reproducibility workflow uses ten `.xlsb` workbooks from a publicly available industrial basic oxygen furnace (BOF) dataset. The original online data source provides the source materials under its own terms. The Git source tree does not store these workbooks, and the software repository's MIT license does not apply to them.
 
 If you already have the separate workbook ZIP, check its SHA-256 against the accompanying checksum file, then extract it at the repository root. The archive places the workbooks under `data/Data/`. No GitHub Release download is assumed.
 

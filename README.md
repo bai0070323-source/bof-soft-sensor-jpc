@@ -29,7 +29,7 @@ The existing workflow was exercised using Python 3.14.0 with these installed ver
 
 ## Data access
 
-The ten third-party `.xlsb` workbooks are available through the [original publisher's website](http://www.apmcm.org/) under its terms. The [data access guide](data/README.md) lists the exact filenames and installation options. If you already have the separate workbook ZIP, extract it at the repository root to populate `data/Data/`. Otherwise, place the workbooks in that directory or set `BOF_DATA_DIR` to their location. `scripts/rebuild_reference_archive.py` verifies the ten workbook SHA-256 digests before reading them. The repository's MIT license covers original software, not the workbooks.
+The ten third-party `.xlsb` workbooks are available through the original online data source under its terms. The [data access guide](data/README.md) lists the exact filenames and installation options. If you already have the separate workbook ZIP, extract it at the repository root to populate `data/Data/`. Otherwise, place the workbooks in that directory or set `BOF_DATA_DIR` to their location. `scripts/rebuild_reference_archive.py` verifies the ten workbook SHA-256 digests before reading them. The repository's MIT license covers original software, not the workbooks.
 
 ## Figures
 
