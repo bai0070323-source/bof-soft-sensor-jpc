@@ -41,7 +41,7 @@ python figures/make_figures.py
 python figures/make_figures.py --mode summary
 ```
 
-The summary mode generates eight outputs: `fig1_framework`, `fig2_forecast_timing`, `fig5_paired_effects`, `fig6_baseline_comparison`, `fig8_smith_frontier`, `fig9_fault_monitoring`, `fig10_stress_and_stages`, and `graphical_abstract`. It skips the four data- or cache-dependent figures. The numbered prefixes are script identifiers, not necessarily the manuscript order: `fig1_framework.pdf` is manuscript Fig. 1 and `fig4_clock_and_breaks.pdf` is manuscript Fig. 3. Outputs go to `figures/output/` (PDF and graphical-abstract PNG) and `figures/preview/` (color and grayscale PNG previews).
+The summary mode generates nine outputs: `fig1_framework`, `fig2_forecast_timing`, `fig5_paired_effects`, `fig6_baseline_comparison`, `fig8_smith_frontier`, `fig9_fault_monitoring`, `fig10_stress_and_stages`, `fig12_gating_mechanism`, and `graphical_abstract`. It skips the four data- or cache-dependent figures. The numbered prefixes are script identifiers, not necessarily the manuscript order: `fig1_framework.pdf` is manuscript Fig. 1, `fig12_gating_mechanism.pdf` is manuscript Fig. 3, and `fig4_clock_and_breaks.pdf` is manuscript Fig. 4. Outputs go to `figures/output/` (PDF and graphical-abstract PNG) and `figures/preview/` (color and grayscale PNG previews).
 
 `--mode full` requires the authorized workbooks plus generated local caches from the workflow below. It checks prerequisites before generating the full figure set:
 

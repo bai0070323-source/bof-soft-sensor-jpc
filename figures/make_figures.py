@@ -1232,6 +1232,124 @@ def graphical_abstract():
     return fig
 
 
+def fig12_gating_mechanism():
+    fig, axes = plt.subplots(1, 2, figsize=(170 * MM, 74 * MM), layout="none")
+    fig.subplots_adjust(left=0.075, right=0.985, top=0.87, bottom=0.175, wspace=0.29)
+
+    # (a) Inverse-linear reliability decay across audited sharpness k_gate
+    ax = axes[0]
+    d = np.linspace(0.0, 2.5, 400)
+    ax.axhspan(0.80, 1.04, color=COOL, alpha=0.26, zorder=0)
+    ax.axhspan(0.0, 0.80, color=WARM, alpha=0.14, zorder=0)
+    ax.axhline(0.80, color=MUTED, ls=":", lw=0.95, zorder=2)
+
+    specs = (
+        (1, SLATE, ":", 1.15, r"$k_{\mathrm{gate}}=1$"),
+        (2, TEAL, "-.", 1.25, r"$k_{\mathrm{gate}}=2$"),
+        (3, DEEP_BLUE, "-", 2.10, r"$k_{\mathrm{gate}}=3$ (preset)"),
+        (5, CORAL, "--", 1.35, r"$k_{\mathrm{gate}}=5$"),
+        (10, DEEP_CORAL, (0, (3.2, 1.2, 1.0, 1.2)), 1.30, r"$k_{\mathrm{gate}}=10$"),
+    )
+    for kg, col, ls, lw, lbl in specs:
+        r = 1.0 / (1.0 + kg * d)
+        ax.plot(d, r, color=col, ls=ls, lw=lw, label=lbl, zorder=4 if kg == 3 else 3)
+
+    # Mark preset threshold crossing at r=0.8 (d = 1/12)
+    d_thr = 0.25 / 3.0
+    ax.scatter([d_thr], [0.80], s=32, color=BLUE, edgecolor=INK, lw=0.7, zorder=5)
+    ax.text(1.48, 0.85, r"Nominal ($r \geq 0.8$)", fontsize=6.4, color=DEEP_BLUE, fontweight="bold")
+    ax.text(1.48, 0.735, r"Low-reliability ($r < 0.8$)", fontsize=6.3, color=DEEP_CORAL)
+
+    ax.set_xlim(0.0, 2.5)
+    ax.set_ylim(0.0, 1.04)
+    ax.set_xlabel(r"Normalized excursion distance $d$ ($d_{\mathrm{phase}}$ or $d_{\mathrm{spec}}$)")
+    ax.set_ylabel(r"Causal reliability score $r = (1 + k_{\mathrm{gate}} d)^{-1}$")
+    ax.set_title("(a) Inverse-linear reliability decay", loc="left")
+    style_axes(ax)
+    ax.legend(
+        loc="upper right",
+        bbox_to_anchor=(0.99, 0.70),
+        frameon=True,
+        facecolor="white",
+        framealpha=0.95,
+        edgecolor=GRID,
+        fontsize=6.3,
+        handlelength=2.2,
+    )
+
+    # (b) Exact bilinear V3 routing regimes over (r_P, r_S) in [0, 1]^2
+    ax = axes[1]
+    from matplotlib.patches import Polygon
+
+    # Three exact dominant-weight polygons meeting at (0.5, 0.5)
+    poly_f = Polygon([[0.5, 0.5], [1.0, 0.5], [1.0, 1.0], [0.5, 1.0]],
+                     closed=True, facecolor=COOL, alpha=0.68, edgecolor="none", zorder=1)
+    poly_p = Polygon([[0.0, 0.0], [1.0, 0.0], [1.0, 0.5], [0.5, 0.5]],
+                     closed=True, facecolor="#DCEBE8", alpha=0.72, edgecolor="none", hatch="///", zorder=1)
+    poly_s = Polygon([[0.0, 0.0], [0.5, 0.5], [0.5, 1.0], [0.0, 1.0]],
+                     closed=True, facecolor=WARM, alpha=0.68, edgecolor="none", hatch="...", zorder=1)
+    poly_p.set_edgecolor("#9CBAB6")
+    poly_p.set_linewidth(0.0)
+    poly_s.set_edgecolor("#D49B9F")
+    poly_s.set_linewidth(0.0)
+    for poly in (poly_f, poly_p, poly_s):
+        ax.add_patch(poly)
+
+    # Subtle normalized-weight contours for w_F = r_P*r_S / (r_P + r_S - r_P*r_S)
+    gx = np.linspace(0.01, 1.0, 220)
+    gy = np.linspace(0.01, 1.0, 220)
+    RP, RS = np.meshgrid(gx, gy)
+    WF = (RP * RS) / np.maximum(RP + RS - RP * RS, 1e-9)
+    cs = ax.contour(RP, RS, WF, levels=[0.25, 0.50, 0.75], colors=[DEEP_BLUE], linewidths=0.75, linestyles=":", zorder=2)
+    ax.clabel(cs, fmt=r"$\tilde{w}_F=%.2f$", fontsize=5.8, inline=True, inline_spacing=2, manual=[(0.36, 0.42), (0.80, 0.57), (0.84, 0.84)])
+
+    # Exact regime boundary segments meeting at (0.5, 0.5)
+    ax.plot([0.5, 1.0], [0.5, 0.5], color=INK, lw=0.95, ls="--", zorder=3)
+    ax.plot([0.5, 0.5], [0.5, 1.0], color=INK, lw=0.95, ls="--", zorder=3)
+    ax.plot([0.0, 0.5], [0.0, 0.5], color=INK, lw=0.95, ls="--", zorder=3)
+
+    # Region labels placed cleanly away from arrows & contours
+    box_kw = dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor=GRID, alpha=0.92, lw=0.6)
+    ax.text(0.68, 0.72, "Joint Fusion ($F$)\ndominant", ha="center", va="center",
+            fontsize=6.5, fontweight="bold", color=DEEP_BLUE, bbox=box_kw, zorder=5)
+    ax.text(0.56, 0.21, "Process-Phase ($P$)\noptical fallback", ha="center", va="center",
+            fontsize=6.5, fontweight="bold", color="#2B615B", bbox=box_kw, zorder=5)
+    ax.text(0.24, 0.62, "Spectral ($S$)\nprocess rescue", ha="center", va="center",
+            fontsize=6.5, fontweight="bold", color=DEEP_CORAL, bbox=box_kw, zorder=5)
+
+    # Operational failure trajectories starting from nominal (0.93, 0.93)
+    ax.scatter([0.93], [0.93], s=36, color=DEEP_BLUE, edgecolor="white", lw=0.8, zorder=6)
+    ax.text(0.92, 0.975, "Nominal", ha="right", va="bottom", fontsize=6.0, fontweight="bold", color=INK, zorder=6)
+
+    # Trajectory 1: optical saturation (r_P ~ 1, r_S drops -> F to P)
+    ax.annotate(
+        "", xy=(0.93, 0.14), xytext=(0.93, 0.90),
+        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.26", color=DEEP_BLUE, lw=1.6),
+        zorder=6,
+    )
+    ax.text(0.895, 0.36, "Optical\nsaturation", ha="right", va="center", fontsize=6.0,
+            color=DEEP_BLUE, fontweight="bold",
+            bbox=dict(boxstyle="round,pad=0.14", facecolor="white", edgecolor="none", alpha=0.85), zorder=6)
+
+    # Trajectory 2: cadence/O2 drift (r_S ~ 1, r_P drops -> F to S)
+    ax.annotate(
+        "", xy=(0.14, 0.93), xytext=(0.90, 0.93),
+        arrowprops=dict(arrowstyle="-|>,head_length=0.45,head_width=0.26", color=DEEP_CORAL, lw=1.6),
+        zorder=6,
+    )
+    ax.text(0.45, 0.875, r"Cadence / $\mathrm{O}_2$ drift", ha="center", va="top", fontsize=6.0,
+            color=DEEP_CORAL, fontweight="bold",
+            bbox=dict(boxstyle="round,pad=0.14", facecolor="white", edgecolor="none", alpha=0.85), zorder=6)
+
+    ax.set_xlim(0.0, 1.02)
+    ax.set_ylim(0.0, 1.03)
+    ax.set_xlabel(r"Process-phase reliability $r_P$")
+    ax.set_ylabel(r"Spectral reliability $r_S$")
+    ax.set_title("(b) Bilinear V3 routing map (fusion preferred)", loc="left")
+    style_axes(ax, grid_axis="")
+    return fig
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mode", choices=("summary", "full"), default="summary",
@@ -1252,6 +1370,7 @@ def main():
         ("fig9_fault_monitoring", fig9_fault_monitoring),
         ("fig10_stress_and_stages", fig10_stress_and_stages),
         ("fig11_interpretability_gate", fig11_interpretability_gate),
+        ("fig12_gating_mechanism", fig12_gating_mechanism),
         ("graphical_abstract", graphical_abstract),
     )
     if args.mode == "summary":
