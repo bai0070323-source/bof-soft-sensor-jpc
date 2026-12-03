@@ -733,11 +733,11 @@ def fig6_baseline_comparison():
 
     legend_handles = [
         plt.Rectangle((0, 0), 1, 1, facecolor=BLUE, edgecolor=DEEP_BLUE, lw=0.7, label="Process only"),
-        plt.Rectangle((0, 0), 1, 1, facecolor=CORAL, edgecolor=DEEP_CORAL, hatch="///", lw=0.7, label="Process + spectra (///; xxx if > cap)"),
+        plt.Rectangle((0, 0), 1, 1, facecolor=CORAL, edgecolor=DEEP_CORAL, hatch="///", lw=0.7, label="Process + spectra (hatched)"),
         Line2D([], [], color=TEAL, ls="--", lw=1.35, label="V3 MoE (gated reference)"),
     ]
     fig.legend(handles=legend_handles, loc="lower center", bbox_to_anchor=(0.53, 0.032), ncol=3, frameon=False, fontsize=6.9, columnspacing=1.4)
-    fig.text(0.53, 0.008, "* Hatched xxx bars exceed panel scale; exact MAE value printed above each bar.", ha="center", va="center", fontsize=6.4, color=MUTED)
+    fig.text(0.53, 0.008, "* Cross-hatched bars exceed panel scale; exact MAE value printed above each bar.", ha="center", va="center", fontsize=6.4, color=MUTED)
     return fig
 
 
