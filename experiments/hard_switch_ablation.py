@@ -205,9 +205,25 @@ def main():
                             if delta >= 1e-9:
                                 raise AssertionError(f"{sp} {h} {case} {m}: {mae[m]} vs archived {old}")
                             out["reference_max_abs_error"] = max(out["reference_max_abs_error"], delta)
-                    by_case[case][h] = dict(rows=int(matched.sum()), mae=mae,
-                                            spectral_rows=int(np.count_nonzero(matched & pick_s)),
-                                            joint_switch_rows=int(np.count_nonzero(matched & pick_joint)))
+                    m = matched.astype(bool)
+                    s_rows = int(np.count_nonzero(m & pick_s))
+                    j_rows = int(np.count_nonzero(m & pick_joint))
+                    proc_rows = int(np.count_nonzero(m & ~pick_s & ~opt_ok))
+
+                    def transitions(route):
+                        route = route[m]
+                        return int(np.count_nonzero(route[1:] != route[:-1]))
+
+                    by_case[case][h] = dict(
+                        rows=int(m.sum()), mae=mae,
+                        spectral_rows=s_rows, joint_switch_rows=j_rows,
+                        hs_s_switched_rows=s_rows, hs_j_switched_rows=j_rows,
+                        hs_jps_proc_fallback_rows=proc_rows, hs_jps_spectral_rows=s_rows,
+                        hs_jps_nondefault_rows=s_rows + proc_rows,
+                        hs_s_transitions=transitions(pick_s),
+                        hs_j_transitions=transitions(pick_joint),
+                        hs_jps_transitions=transitions(np.where(pick_s, 2, np.where(opt_ok, 1, 0))),
+                    )
                 clear_fusion_caches(eng)
                 print(f"Verified {sp} {h}", flush=True)
             out["species"][sp] = {

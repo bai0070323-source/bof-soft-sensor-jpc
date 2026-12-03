@@ -71,13 +71,14 @@ Optionally, after the cache is rebuilt, `python experiments/benchmark.py --archi
 
 ### Table-by-table reproducibility boundary
 
-| Manuscript result | Inputs and reproduction boundary |
+| Manuscript / supplement result | Inputs and reproduction boundary |
 | --- | --- |
-| Table 2: spectral conditioning and clipping | The conditioning and clipping-policy routines in `src/solve_task1.py` and `src/solve_task3.py` operate from the workbooks. The legacy clipping analysis calibrates leads rather than reading the frozen outer-fold lead map; it is not a separate command in the workflow above. |
-| Table 4: fixed-lead sensitivity | The 30 s and 35 s sensitivity runs in `experiments/extensions.py` use prespecified leads; they do not estimate or read frozen fold leads for these runs. Other comparisons in that script do use the archive. |
-| Tables 3 and 4: benchmarks and other matched ablations | `experiments/benchmark.py`, `experiments/ablation.py`, and `experiments/extra_baselines.py` use workbooks and archived fold leads; they use the reconstructed reference predictions where needed for matched support. |
-| Table 5: stress and hard-switch comparisons | `experiments/phase3_diagnostics.py` and `experiments/hard_switch_ablation.py` use archived fold leads, fold selections, and the locally generated spectral-ablation matched-row masks. The hard-switch script checks pre-existing stress MAEs before writing its aggregate report. |
-| Tables 6 and 7: Smith replay and analyzer fault monitoring | `experiments/extensions.py` and `experiments/phase3_diagnostics.py` reproduce the replay and monitoring analyses using archived leads and reconstructed or locally fitted model predictions as applicable. |
+| Main Table 1 and Supplementary Table S5: benchmarks | `experiments/benchmark.py` and `experiments/extra_baselines.py` use the workbooks and archived fold leads, and use the reconstructed reference predictions where needed for matched support. |
+| Supplementary Table S2: spectral conditioning and clipping | The conditioning and clipping-policy routines in `src/solve_task1.py` and `src/solve_task3.py` operate from the workbooks. The legacy clipping analysis calibrates leads rather than reading the frozen outer-fold lead map; it is not a separate command in the workflow above. |
+| Supplementary Tables S6 and S8: fixed-lead sensitivity (30 s and 35 s) | The 30 s and 35 s sensitivity runs in `experiments/extensions.py` use prespecified leads; they do not estimate or read frozen fold leads for these runs. Other matched ablations and sensitivity audits in Supplementary Tables S6–S10 use archived leads and reconstructed reference predictions where needed. |
+| Main Table 2 and Supplementary Tables S11–S13: stress tests and hard-switch comparisons | `experiments/phase3_diagnostics.py` and `experiments/hard_switch_ablation.py` use archived fold leads, fold selections, and the locally generated spectral-ablation matched-row masks. `results/hard_switch_ablation.json` stores per-heat MAE, matched-row non-default routed-frame counts, and route-transition counts across successive matched rows for the clean baseline and all eight perturbations. The hard-switch script checks pre-existing stress MAEs before writing its aggregate report. |
+| Main Table 3 and Supplementary Table S14: offline Smith replay, EMA gain sweep, and latency | `experiments/extensions.py` and `experiments/phase3_diagnostics.py` reproduce the replay, gain sweep, and single-thread latency measurements using archived leads and reconstructed or locally fitted model predictions as applicable. |
+| Main Table 4: zero-horizon analyzer fault monitoring | `experiments/phase3_diagnostics.py` reproduces the injected-fault detection delays and healthy out-of-fold false-alarm rates using archived leads and locally fitted or reconstructed model predictions. |
 
 The frozen lead map is in `results/archive/task3/step3_nested_benchmark.json` (the V3 archive has the same fold leads). `scripts/rebuild_reference_archive.py` reconstructs reference predictions using archived leads and selected settings; it does not rerun the original lag search or the full legacy model selection.
 
