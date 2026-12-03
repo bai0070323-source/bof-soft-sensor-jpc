@@ -61,12 +61,25 @@ python experiments/ablation.py gate
 python experiments/extra_baselines.py
 python experiments/extensions.py
 python experiments/phase3_diagnostics.py
+python experiments/hard_switch_ablation.py
 python figures/make_figures.py --mode full
 ```
 
 The first command rebuilds a private NPZ cache at `results/archive/task3_moe_predictions.npz` and an aggregate JSON report at `results/task3_smith_gate_eval.json`. The NPZ contains frame-level raw-derived measurements/predictions and is ignored by version control; do not share it. Later experiment commands also write caches and aggregate outputs, and may overwrite files in `results/` or generated figure directories. Back up any outputs you want to retain.
 
 Optionally, after the cache is rebuilt, `python experiments/benchmark.py --archive-only` checks the included legacy printed Table 7 reference. This check depends on the reconstructed cache and aggregate reference files; it is not a standalone validation of the manuscript's JPC tables.
+
+### Table-by-table reproducibility boundary
+
+| Manuscript result | Inputs and reproduction boundary |
+| --- | --- |
+| Table 2: spectral conditioning and clipping | The conditioning and clipping-policy routines in `src/solve_task1.py` and `src/solve_task3.py` operate from the workbooks. The legacy clipping analysis calibrates leads rather than reading the frozen outer-fold lead map; it is not a separate command in the workflow above. |
+| Table 4: fixed-lead sensitivity | The 30 s and 35 s sensitivity runs in `experiments/extensions.py` use prespecified leads; they do not estimate or read frozen fold leads for these runs. Other comparisons in that script do use the archive. |
+| Tables 3 and 4: benchmarks and other matched ablations | `experiments/benchmark.py`, `experiments/ablation.py`, and `experiments/extra_baselines.py` use workbooks and archived fold leads; they use the reconstructed reference predictions where needed for matched support. |
+| Table 5: stress and hard-switch comparisons | `experiments/phase3_diagnostics.py` and `experiments/hard_switch_ablation.py` use archived fold leads, fold selections, and the locally generated spectral-ablation matched-row masks. The hard-switch script checks pre-existing stress MAEs before writing its aggregate report. |
+| Tables 6 and 7: Smith replay and analyzer fault monitoring | `experiments/extensions.py` and `experiments/phase3_diagnostics.py` reproduce the replay and monitoring analyses using archived leads and reconstructed or locally fitted model predictions as applicable. |
+
+The frozen lead map is in `results/archive/task3/step3_nested_benchmark.json` (the V3 archive has the same fold leads). `scripts/rebuild_reference_archive.py` reconstructs reference predictions using archived leads and selected settings; it does not rerun the original lag search or the full legacy model selection.
 
 ## Citation and rights
 

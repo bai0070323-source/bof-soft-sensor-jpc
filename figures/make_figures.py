@@ -938,7 +938,7 @@ def fig9_fault_monitoring():
         else:
             seq_node = sf["fault_monitoring"][sp]["sequential_models"][key]["healthy_far"]
             sub_node = seq_node["gated"] if "gated" in seq_node else seq_node["ungated"]
-            node = sub_node["shared"]
+            node = sub_node["loho"]
         for c_i, hn in enumerate(heats_val):
             hmap[r_i, c_i] = 100.0 * node["by_heat"][hn]["alarm_fraction"]
         hmap[r_i, len(heats_val)] = 100.0 * node["median"]
@@ -1182,7 +1182,7 @@ def graphical_abstract():
     def link(x0, y0, x1, y1, col):
         ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>,head_length=4.5,head_width=2.6", color=col, lw=1.35, zorder=5))
 
-    ax.text(50, 38.4, "Causal Steel Converter Off-Gas Soft Sensing: Regime Separation, Reliability Gating & Closed-Loop Control",
+    ax.text(50, 38.4, "BOF Off-Gas Soft Sensing: Reliability Gating & Delayed-Feedback Replay",
             ha="center", va="center", fontsize=7.4, fontweight="bold", color=INK)
 
     card(
@@ -1214,12 +1214,13 @@ def graphical_abstract():
     )
     card(
         71.5, 4.0, 27.0, 31.2,
-        "3. Closed-Loop Control & Faults",
+        "3. Smith Replay & Faults",
         r"$\bullet$ Smith feedback ($P = 0$–$120$ s):" + "\n"
         r"  HGB (proc.) cuts CO error $-38.9\%$" + "\n"
         r"  to 3.261 $\mathrm{m^3/s}$ (beats hold on 9/10)" + "\n"
         r"$\bullet$ $H=0$ s 2-layer analyzer monitor:" + "\n"
-        r"  Stuck/Drift in 4.5 s (FAR $\leq 2.9\%$ HW)",
+        r"  L1 HW: 30–35 s (FAR $\leq 2.9\%$)" + "\n" +
+        r"  L2: 4.5 s on selected injected faults",
         "#EEF6F5", TEAL, "#2D5E59",
     )
 
